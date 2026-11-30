@@ -4,6 +4,10 @@
 
 Web版はこちら： https://unsolublesugar.github.io/daily-tech-news/archives/index.html
 
+## 2026年12月
+
+- [12/01](2026/12/2026-12-01.md) | [Web版](2026/12/2026-12-01.html) — WebブラウザでLinuxが動作する「unkernel 0.3」リリース、USBやシリアルポート、Bluetoothをサポート | gihyo.jp
+
 ## 2026年11月
 
 - [11/30](2026/11/2026-11-30.md) | [Web版](2026/11/2026-11-30.html) — ゆうちょ銀行の2,574億円の勘定系オープン化を読み解く ― 脱メインフレーム、COBOL、PITON、生成AI - Qiita
