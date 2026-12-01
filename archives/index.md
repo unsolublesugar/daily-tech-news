@@ -6,6 +6,7 @@ Web版はこちら： https://unsolublesugar.github.io/daily-tech-news/archives/
 
 ## 2026年12月
 
+- [12/02](2026/12/2026-12-02.md) | [Web版](2026/12/2026-12-02.html) — PCの半角・全角キーを不要とするべく生み出された新感覚IME「Meltype」、英語を自動認識して半角のままにしてくれるし入力中にライブ変換もしてくれる
 - [12/01](2026/12/2026-12-01.md) | [Web版](2026/12/2026-12-01.html) — WebブラウザでLinuxが動作する「unkernel 0.3」リリース、USBやシリアルポート、Bluetoothをサポート | gihyo.jp
 
 ## 2026年11月
