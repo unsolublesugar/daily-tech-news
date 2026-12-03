@@ -6,6 +6,7 @@ Web版はこちら： https://unsolublesugar.github.io/daily-tech-news/archives/
 
 ## 2026年12月
 
+- [12/04](2026/12/2026-12-04.md) | [Web版](2026/12/2026-12-04.html) — Cloudflare will be fully post-quantum in 2027
 - [12/03](2026/12/2026-12-03.md) | [Web版](2026/12/2026-12-03.html) — Announcing database branching for Amazon Aurora PostgreSQL (Preview) - AWS
 - [12/02](2026/12/2026-12-02.md) | [Web版](2026/12/2026-12-02.html) — PCの半角・全角キーを不要とするべく生み出された新感覚IME「Meltype」、英語を自動認識して半角のままにしてくれるし入力中にライブ変換もしてくれる
 - [12/01](2026/12/2026-12-01.md) | [Web版](2026/12/2026-12-01.html) — WebブラウザでLinuxが動作する「unkernel 0.3」リリース、USBやシリアルポート、Bluetoothをサポート | gihyo.jp
