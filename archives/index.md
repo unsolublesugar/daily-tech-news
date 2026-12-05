@@ -6,6 +6,7 @@ Web版はこちら： https://unsolublesugar.github.io/daily-tech-news/archives/
 
 ## 2026年12月
 
+- [12/06](2026/12/2026-12-06.md) | [Web版](2026/12/2026-12-06.html) — Claude Code のサブスクリプションで e2e を動かす
 - [12/05](2026/12/2026-12-05.md) | [Web版](2026/12/2026-12-05.html) — GitHub ActionsのrunnerをBlacksmithに乗り換えたらCI/CDが安くて速くなった話 - Sansan Tech Blog
 - [12/04](2026/12/2026-12-04.md) | [Web版](2026/12/2026-12-04.html) — Cloudflare will be fully post-quantum in 2027
 - [12/03](2026/12/2026-12-03.md) | [Web版](2026/12/2026-12-03.html) — Announcing database branching for Amazon Aurora PostgreSQL (Preview) - AWS
