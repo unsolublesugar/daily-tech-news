@@ -6,6 +6,7 @@ Web版はこちら： https://unsolublesugar.github.io/daily-tech-news/archives/
 
 ## 2026年12月
 
+- [12/07](2026/12/2026-12-07.md) | [Web版](2026/12/2026-12-07.html) — 仕様書を、AI が読める形にした：取得・整形・振り分けの設計
 - [12/06](2026/12/2026-12-06.md) | [Web版](2026/12/2026-12-06.html) — Claude Code のサブスクリプションで e2e を動かす
 - [12/05](2026/12/2026-12-05.md) | [Web版](2026/12/2026-12-05.html) — GitHub ActionsのrunnerをBlacksmithに乗り換えたらCI/CDが安くて速くなった話 - Sansan Tech Blog
 - [12/04](2026/12/2026-12-04.md) | [Web版](2026/12/2026-12-04.html) — Cloudflare will be fully post-quantum in 2027
