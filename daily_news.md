@@ -1,4 +1,4 @@
-# 今日のテックニュース (2026-12-12)
+# 今日のテックニュース (2026-12-13)
 
 📚 [過去のニュースを見る](archives/index.md) | 🌐 [Web版を見る](https://unsolublesugar.github.io/daily-tech-news/) | 📡 [RSSフィードを購読](https://unsolublesugar.github.io/daily-tech-news/rss.xml)
 
@@ -14,71 +14,71 @@ https://unsolublesugar.github.io/daily-tech-news/
 ---
 ## Tech Blog Weekly
 
-- [JJUGCCC2026FallでJakartaDataの話をしてきました | 三菱UFJインフォメーションテクノロジーテックブログのフィード](https://zenn.dev/muit_techblog/articles/d4730dbf2f0fe3)
-- [AIエージェントをクリティカルパスに置かない設計：コードで先に出すテンプレートとエージェントによる差し替え | GENDAのフィード](https://zenn.dev/genda_jp/articles/6ef38c589c4d00)
-- [Power Automateを初めて使って、予約表づくりを自動化してみた | Alternative Architecture DOJO](https://aadojo.alterbooth.com/entry/2026/12/12/000000)
-- [【機械学習入門】モデルの事前作業：欠落データ（Missing Values）の試行錯誤とData Leakage | テコテック開発者ブログ](https://tec.tecotec.co.jp/entry/2026/12/12/000000)
-- [初めてのSPAJAM ─ 予選突破から本選まで | FURYU Tech Blog - フリュー株式会社](https://tech.furyu.jp/entry/2026121209000000)
+- [DBツールに sqlc * Atlas を選定した | RecoChoku Engineering Blog](https://techblog.recochoku.jp/13603)
+- [Outlook の会議室予約に承認フローを足す (Power Automate + Forms) | Alternative Architecture DOJO](https://aadojo.alterbooth.com/entry/2026/12/13/000000)
+- [「AIを活用」を超えて、ゲーム開発を「AIが遂行」する環境を目指して | Sumzap Engineering Blog](https://tech.sumzap.co.jp/entry/from-using-ai-to-ai-driven-game-development)
+- [みんな！今年のクリスマスプレゼントはiPhone Duoにしよう！〜 1ヶ月使って感じたこと〜 | テコテック開発者ブログ](https://tec.tecotec.co.jp/entry/2026/12/13/000000)
+- [電子工作サークル活動レポート2026 〜AIと動くものを作ろうぜ！〜 | フォトシンス エンジニアブログ](https://akerun.hateblo.jp/entry/2026/12/13/ClubActivityReport2026)
 
 
 ---
 ## Zenn
 
+- [コンテキストスイッチとの戦い](https://zenn.dev/s_yoshida/articles/context-switch-battle)
 - [富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術](https://zenn.dev/turing_motors/articles/60be102bac7cb4)
-- [地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている](https://zenn.dev/karamage/articles/b43b54961559ea)
-- [iOS開発におけるSoftware Factory の実現に向けてIntegration Test を拡充させる](https://zenn.dev/kauche/articles/1f9c1f993164ee)
-- [AIスロップは「書く前」に生まれている。資料レビューで気づいた原因と対策案](https://zenn.dev/kudosho/articles/ai-slop-starts-before-writing)
-- [64bit の Excel が Application.Run で落ちるバグ](https://zenn.dev/prizmprograms/articles/excel-run-crash-64bit)
+- [「とりあえずアップデート」で終わらせないために、脆弱性の影響判定エージェントの運用を始めてみる](https://zenn.dev/mediba/articles/75b93e3cbd04a2)
+- [AI が書いたコードを人間はどこまで把握すべきか？ Lean 4 と PBT から考える「仕様と実装の分離」](https://zenn.dev/lambda_funtaro/articles/lean4-spec-and-impl-separation)
+- [社内で毎週30分のAIキャッチアップ会を16回やって、やめた話](https://zenn.dev/port_inc/articles/8dd023387b5d0a)
 
 
 ---
 ## Qiita
 
-- [12時間の朗読を聴かせたのに、（ ´∀｀）は「あおい」が言えなかった話](https://qiita.com/taguchi_sapeet/items/472cc93e72eaf0b72f69?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)
-- [我々新卒エンジニアは何を伸ばせばいいのか](https://qiita.com/kokokoko0825/items/c99ab8ed63ffb03e6dff?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)
-- [AIの正論に流されて、自分の問いを見失った話](https://qiita.com/takumu-takahashi/items/ebd521a3faa0a569f076?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)
-- [FlutterアプリにiPhone・Android両対応のホーム画面ウィジェットを作る仕組み](https://qiita.com/raphael-kawabata/items/f48d05c7af4b1f148fd9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)
-- [Gemini活用で自動テストの事前準備を効率化するWebアプリを作ってみた](https://qiita.com/u-n-o/items/93777f534625bcd3b372?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)
+- [勉強しないといけない理由を自分なりに言語化してみた](https://qiita.com/koki-narumi/items/3bc6a7af2a81f456a3af?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)
+- [Issue artifacts が GA！Issue に調査メモとモックを残す：エージェント運用の新しい定番](https://qiita.com/shahin0809/items/781347b543fa2fb70952?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)
+- [Actions ログの Secret scanning が GA！マスキングとの違いと、アラートが出たときの初動](https://qiita.com/shahin0809/items/8a37b7d038e5a888cca7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)
+- [今日から始める AI×bot](https://qiita.com/chanta/items/81ac24a75d4ce0ee8d62?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)
+- [Sunsama という時間管理の考え方（と、仕事道具をバイブコードする）って素敵](https://qiita.com/Flisan/items/7a15b9e2ebc0b9a8e7fa?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)
 
 
 ---
 ## はてなブックマーク - IT（人気）
 
-- [「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告 - はてなの告知](https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000)
-- [FANZA「成人向けAI画像生成サービス」開始 画風や色調も変更可能](https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/)
-- [【完全解説】Cloudflareの教科書 ― ゼロから学ぶWeb開発とインフラ｜増田 大夢｜CRAFTORY](https://note.com/hiromu0228/n/n5a8035a86245)
-- [「Rust」＋「GPUI」で速さを追求したファイラー「Arke」、脱「エクスプローラー」の新たな候補／縦タブ、2画面分割、クイックプレビュー、写真ビューなど機能も充実【レビュー】](https://forest.watch.impress.co.jp/docs/review/2163895.html)
-- [私のdiscordの時代が終わって私の知るインターネットも終わった - シロクマの屑籠](https://p-shirokuma.hatenadiary.com/entry/20261211/1796976000)
+- [セコムトラストシステムズの電子証明書発行に不備、約14万3,000件が失効対象に 国立情報学研究所（NII）が緊急再発行を要請、大学・病院・企業のシステム停止に警戒|セキュリティニュースのセキュリティ対策Lab](https://rocket-boys.co.jp/security-measures-lab/secom-nii-upki-certificate-serial-number-ation-20261212/)
+- [当社サイトへの不正アクセスによるお客様情報流出のお詫びとお知らせ（最終報）｜ソースネクスト](https://www.sourcenext.com/support/i/2026/1211_info/)
+- [Portable Markdown (PMD) – Markdown with a fixed page layout](https://portablemarkdown.com/)
+- [Macのメンテナンスツールを CleanMyMac から Mole へ乗り換えた](https://zenn.dev/t_kitamura/articles/d4c770661c2dc0)
+- [AI時代の最低限セキュリティ - Qiita](https://qiita.com/okahirocom/items/eb735c141b6e766996ed)
 
 
 ---
 ## はてなブックマーク - IT（新着）
 
-- [「XBOXをボイコットしよう」とBig Walkの開発元がThe Game Awardsの受賞スピーチで発言、Microsoftも声明を発表](https://gigazine.net/news/20261212-xbox-responds-big-walk-creator-boycott-call/)
-- [人気協力ゲーム『Big Walk』開発者、受賞スピーチで「XBOXのボイコット」を訴え波紋広げる。パレスチナ問題を巡る抗議に、マイクロソフトもすぐさま声明 - AUTOMATON](https://automaton-media.com/articles/newsjp/20261211-484544/)
-- [Windows・macOS・LinuxでローカルとクラウドのAIを使い分け会議の文字起こし・複数話者認識・音声文字入力・音声や動画ファイルの書き起こしができるオープンソースアプリ「OpenWhispr」](https://gigazine.net/news/20261211-openwhispr/)
-- [“お詫び金2000円”の楽天証券、「テスト環境に本番データ」の原因は？ 初報から3週間後の初会見で語ったこと](https://www.itmedia.co.jp/news/article/2612/11/2000003977/)
-- [ルールもツールも削ぎ落としたMicrosoft製ハーネス「Freehand」、Blenderに代わる1.7MBのAI向け3Dエンジン「Forma」など生成AI技術5つを解説（生成AIウィークリー） | テクノエッジ TechnoEdge](https://www.techno-edge.net/article/2026/12/11/5978.html)
+- [【悲報】歴代再生数1位がINMU KING解説になりました](https://www.youtube.com/watch?v=VxkUKHoAsIc)
+- [Go 製 Web フレームワーク Laravel Go を試してみた](https://azukiazusa.dev/blog/try-laravel-go)
+- [「iPhone Air 3」、Appleの2028年ロードマップに含まれず 「iPhone Air 2」でシリーズ終了へ - こぼねみ](https://www.kobonemi.com/entry/2026/12/12/iPhone-Air-3-No-Apple-Product-Roadmap-2028)
+- [I turned old phones into a distributed NAS and gained 2TB of local storage](https://www.makeuseof.com/use-old-android-phones-as-distributed-nas/)
+- [Formal Methods Theater](https://buttondown.com/hillelwayne/archive/formal-methods-theater/)
 
 
 ---
 ## DevelopersIO
 
-- [AWS Managed Microsoft AD のコンソールアクセスの委任で、1 つのユーザーに複数のロールを付与したときの挙動を調べてみた](https://dev.classmethod.jp/articles/aws-msad-management-console-access-multiple-roles/)
-- [Amplify Gen3 でバックエンドの型を生成してフロントエンドで使ってみる](https://dev.classmethod.jp/articles/amplify-gen3-gentypes/)
-- [SSM Run Commandが「届かない・終わらない」とき、ステータスは何になるのか？実行タイムアウト・配信タイムアウト・キャンセル・停止中EC2で確かめてみた](https://dev.classmethod.jp/articles/202612-mitsuguchi-ssm-run-command-kensho/)
-- [AI エージェントに証明書を配る仕組みを公開鍵基盤の基礎から理解する: AWS Private CA のサービス関連モード #AWSreInvent](https://dev.classmethod.jp/articles/private-ca-service-affiliated-mode-iam-for-agents/)
-- [AI事業本部にジョインしたりゅーくです！](https://dev.classmethod.jp/articles/202612-ryuku-joined-classmethod/)
+- [JAWS-UG 栃木 オフライン # 11 -年末特別版-で「Aurora Database Branching 触ってみて注意点を見てみた」というタイトルでLT登壇しました](https://dev.classmethod.jp/articles/maruto-lt-20261212-jaws-ug-tochigi-offline-11/)
+- [Redmine を Docker で EC2 に構築し無料プラグインでガントチャートとカンバンを 1 つのツールにまとめてみた](https://dev.classmethod.jp/articles/shoma-tried-building-redmine-with-docker-on-ec2-and-combining-gantt-chart-and-kanban-into-one-tool-with-free-plugin/)
+- [Mac のアプリ版 Ollama のクラウド機能を初回起動から無効にできるのか試してみた](https://dev.classmethod.jp/articles/ollama-mac-disable-cloud-server-json/)
+- [Claude Code v2.1.346 の主要アップデート - OpenTelemetry スパンの拡充とサンドボックスの挙動変更](https://dev.classmethod.jp/articles/20261212-cc-updates-v2-1-346/)
+- [Glue Data CatalogのBusiness ContextとAWS Contextを段階的に足して、エージェントの売上の答えがどう変わるかを試してみた](https://dev.classmethod.jp/articles/regrowth-2026-glue-data-catalog-business-context-aws-context/)
 
 
 ---
 ## gihyo.jp
 
+- [OpenAI、フロンティアモデル「GPT-6.3 Astra」を発表 ――映像と音を直接認識、Codexには持続モードを追加](https://gihyo.jp/article/2026/12/gpt-6-3-astra?utm_source=feed)
 - [Cloudflare、セキュリティ監査スキル「security-audit」を更新 ——コード監査の計画と作業の割り振りをスクリプト化](https://gihyo.jp/article/2026/12/cloudflare-security-audit-skill?utm_source=feed)
 - [Ubuntu Certified Security Scanner Program，ポスト量子暗号（PQC）への移行，Ubuntu 27.04（tenacious）の開発：26.04 to 26.10のアップグレードの開始・ドキュメントの統合](https://gihyo.jp/admin/clip/01/ubuntu-topics/202612/11?utm_source=feed)
 - [dotsを使ってみよう！](https://gihyo.jp/article/2026/12/start-dots?utm_source=feed)
 - [Zed、GPU駆動のRust UIフレームワーク「GPUI」を専用リポジトリで公開](https://gihyo.jp/article/2026/12/gpui-own-repository?utm_source=feed)
-- [第5回 エージェントに画面を渡す時代の作法。権限とプロンプトインジェクションと日本の残り](https://gihyo.jp/article/2026/12/gemini-intelligence-05?utm_source=feed)
 
 
 ---
@@ -94,11 +94,11 @@ https://unsolublesugar.github.io/daily-tech-news/
 ---
 ## CodeZine
 
-- [「Atlas 2.0」でクラウドのムダとリスクを可視化、クリーク・アンド・リバー社と台湾eCloudvalleyが合弁](https://codezine.jp/article/detail/30678)
-- [Aspire 17.0でエージェント向けスキルがプラグイン化、CLI更新なしで最新に](https://codezine.jp/article/detail/30650)
-- [GitHub Copilotコードレビュー、コメントを重大度で絞り込める設定が一般提供に](https://codezine.jp/article/detail/30646)
-- [Chrome DevTools、コーディングエージェントにコメントで指示できる新機能をリリース](https://codezine.jp/article/detail/30648)
-- [SalesforceがAIforceエコシステムを拡張、MCP Serverを12月に一般提供へ](https://codezine.jp/article/detail/30662)
+- [AWS Device Farm、AndroidエミュレーターとiOSシミュレーターをサポート](https://codezine.jp/article/detail/30666)
+- [GitHub Copilotの画像生成機能が一般提供開始、チャットから画像を生成・保存](https://codezine.jp/article/detail/30663)
+- [AWS、「Amazon Transcribe Turbo」のパブリックプレビューを開始](https://codezine.jp/article/detail/30664)
+- [OpenAIが「GPT-6.3 Astra」を発表、音声・動画を直接認識](https://codezine.jp/article/detail/30679)
+- [Google Driveの共有ドライブ、アイテム数の上限が100万個に倍増](https://codezine.jp/article/detail/30665)
 
 
 ---
@@ -114,31 +114,31 @@ https://unsolublesugar.github.io/daily-tech-news/
 ---
 ## connpass - イベント
 
-- [ゆるふわセキュリティ座談会＃０ in 名古屋](https://yurufuwa-security.connpass.com/event/414735/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
-- [Restore Credentialsワークショップ](https://japan-android-group.connpass.com/event/415704/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
-- [人生設計與AI時代生存策略｜AI工作坊 in 上野（706東京空房子）](https://connpass.com/event/416009/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
-- [AI組織のつくり方](https://flp-llc.connpass.com/event/415809/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
-- [第52回 CoderDojo八尾 at yotteco](https://connpass.com/event/415998/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
-- [#p_UG 東京 2027年データとAIで何をやるか―非エンジニア運用から他部署の困りごと解決まで](https://pug.connpass.com/event/415755/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
-- [【大阪】XR、スマートグラス体験会 in うめしばクロス ～クリスマスマーケット～](https://osaka-driven-dev.connpass.com/event/415873/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
-- [（オンライン）C#読書会 DIの原理・原則とパターン No.53](https://cs-reading.connpass.com/event/416002/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
-- [延べ3,000人以上のキャリアを支援した講師に、質問しながら考える副業ライブ](https://connpass.com/event/416000/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
-- [【名古屋開催】第15回 ウェブアクセシビリティ勉強会](https://a11y-discord.connpass.com/event/415979/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
+- [【全国オンライン・参加無料】秋田の高1企画 こどもNISAゲーム勉強会（非勧誘・デモ付）](https://connpass.com/event/416096/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
+- [Linux on Power Porting Guide読み会](https://performanceoptimization.connpass.com/event/416094/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
+- [PyLadies Shizuoka Meetup #5 PyLadies Japan 新年LT会](https://pyladies-shizuoka.connpass.com/event/416082/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
+- [交流会で印象に残る自己紹介(オンライン・無料)](https://connpass.com/event/416092/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
+- [初心者向け Claude Codeの使い方(オンライン・無料)](https://connpass.com/event/416091/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
+- [ぶれない目標の立て方(オンライン・無料)](https://connpass.com/event/416090/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
+- [個人開発者のもくもく会 Part217 in 渋谷](https://k-dev.connpass.com/event/416084/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
+- [【オンライン】ゆるっと もくもく会 for Women (第 289 回)](https://yurumoku-for-women.connpass.com/event/416071/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
+- [【オンライン】ゆるっと もくもく会 for Women (第 288 回)](https://yurumoku-for-women.connpass.com/event/416070/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
+- [第120回 CoderDojo Owari](https://coderdojoowari.connpass.com/event/415884/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
 
 
 ---
 ## TECH PLAY - イベント
 
+- [(無料)【統計検定2級・3級 情報共有会(zoom開催)】対象：2027年1～3月頃の合格を目指す方 (例)「独学で勉強しているけど、お困りの方、受検の結果 不合格だった方」、「これから受検準備を始める方」、「文系出身の方、数学の不安ある方」](https://techplay.jp/event/1003849)
+- [【無料】AI検索の「出た」と「押された」を、無料で見分ける｜Search Console 生成AIレポート実践60分](https://techplay.jp/event/1003850)
+- [インテル® VTune™ プロファイラーの最新機能と日本語パッケージの紹介](https://techplay.jp/event/1003842)
+- [(教室見学・体験) 小学生・中学生対象 Unityでゲームプログラミング！](https://techplay.jp/event/1003841)
 - [人生設計與AI時代生存策略｜AI工作坊 in 上野（706東京空房子）](https://techplay.jp/event/1003840)
 - [延べ3,000人以上のキャリアを支援した講師に、質問しながら考える副業ライブ](https://techplay.jp/event/1003831)
 - [Canva Village Meet for education](https://techplay.jp/event/1003830)
-- [Canvaの新しいクリエイティブAI『Cora』の特集ライブ！](https://techplay.jp/event/1003826)
 - [Web開発で知っておきたい！CSSの基本とレイアウトの仕組みをやさしく解説](https://techplay.jp/event/1003829)
 - [【リアルイベント・事前審査制】Fukuoka EC Community Meetup 2027 なぜ、お客様は1回限りで購入を辞めてしまうのか](https://techplay.jp/event/1003828)
 - [【年内最終】NOBORIBA® SES交流会 in 四谷三丁目｜12/22(火) 10:30-12:00・人材と案件のマッチング](https://techplay.jp/event/1003827)
-- [AI生成コード・レガシーコードを可視化！ ソースコード構造解析ツール 「Understand 」紹介WEBセミナー](https://techplay.jp/event/999415)
-- [ポストAI時代を生き抜く集客戦略/広告費高騰・CV半減の時代、あなたはどう戦うのか？/広告費を半減させながら売上を20％伸ばした経営者が語る顧客接点最大化の法則](https://techplay.jp/event/1003823)
-- [【12/23】データで人を動かす力を、仲間と磨く | DATA Saber - Bridge 2027.3 オンライン説明会](https://techplay.jp/event/1003813)
 
 
 ---
