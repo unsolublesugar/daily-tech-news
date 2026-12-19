@@ -6,6 +6,7 @@ Web版はこちら： https://unsolublesugar.github.io/daily-tech-news/archives/
 
 ## 2026年12月
 
+- [12/20](2026/12/2026-12-20.md) | [Web版](2026/12/2026-12-20.html) — 1.PostgreSQLでデータレイク！？2026年現在の状況を確認する
 - [12/19](2026/12/2026-12-19.md) | [Web版](2026/12/2026-12-19.html) — Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった
 - [12/18](2026/12/2026-12-18.md) | [Web版](2026/12/2026-12-18.html) — これ、Microsoft純正で無料なの？MicrosoftのOSSで仕事が楽になりそうなものを3つピックアップ - Qiita
 - [12/17](2026/12/2026-12-17.md) | [Web版](2026/12/2026-12-17.html) — E2EをAIに丸投げする前の整備
