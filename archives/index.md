@@ -6,6 +6,7 @@ Web版はこちら： https://unsolublesugar.github.io/daily-tech-news/archives/
 
 ## 2026年12月
 
+- [12/22](2026/12/2026-12-22.md) | [Web版](2026/12/2026-12-22.html) — 仕様を知る人がいない、10年以上続くサービスを AI とどう作り直したか | CyberAgent Developers Blog
 - [12/21](2026/12/2026-12-21.md) | [Web版](2026/12/2026-12-21.html) — Authorization: Bearer を書くのをやめて、DPoPを使おう
 - [12/20](2026/12/2026-12-20.md) | [Web版](2026/12/2026-12-20.html) — 1.PostgreSQLでデータレイク！？2026年現在の状況を確認する
 - [12/19](2026/12/2026-12-19.md) | [Web版](2026/12/2026-12-19.html) — Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった
