@@ -6,6 +6,7 @@ Web版はこちら： https://unsolublesugar.github.io/daily-tech-news/archives/
 
 ## 2026年12月
 
+- [12/25](2026/12/2026-12-25.md) | [Web版](2026/12/2026-12-25.html) — AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制
 - [12/24](2026/12/2026-12-24.md) | [Web版](2026/12/2026-12-24.html) — Google Cloud の FDE について紹介
 - [12/23](2026/12/2026-12-23.md) | [Web版](2026/12/2026-12-23.html) — My old phone is now the most versatile accessory on my PC desk
 - [12/22](2026/12/2026-12-22.md) | [Web版](2026/12/2026-12-22.html) — 仕様を知る人がいない、10年以上続くサービスを AI とどう作り直したか | CyberAgent Developers Blog
