@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>今日のテックニュース (2026-12-26)</title>
+
+    <!-- OGP Tags -->
+    <meta property="og:title" content="今日のテックニュース (2026-12-26)">
+    <meta property="og:description" content="忙しいエンジニアのために。毎日サクッとキャッチアップ。">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://unsolublesugar.github.io/daily-tech-news/archives/2026/12/2026-12-26.html">
+    <meta property="og:image" content="https://unsolublesugar.github.io/daily-tech-news/assets/images/OGP.png">
+    <meta property="og:site_name" content="今日のテックニュース">
+
+    <!-- Twitter Card Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:creator" content="@unsoluble_sugar">
+    <meta name="twitter:title" content="今日のテックニュース (2026-12-26)">
+    <meta name="twitter:description" content="忙しいエンジニアのために。毎日サクッとキャッチアップ。">
+    <meta name="twitter:image" content="https://unsolublesugar.github.io/daily-tech-news/assets/images/OGP.png">
+
+    <!-- Favicon Links -->
+    <link rel="apple-touch-icon" sizes="180x180" href="../../../assets/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../../assets/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../../../assets/favicons/favicon-16x16.png">
+    <link rel="manifest" href="../../../assets/favicons/site.webmanifest">
+    <link rel="shortcut icon" href="../../../assets/favicons/favicon.ico">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="../../../assets/css/main.css">
+
+    <!-- 初期描画前にテーマを適用してちらつきを防ぐ -->
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('tech-news-theme');
+                var theme = saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+                document.documentElement.setAttribute('data-theme', theme);
+            } catch (e) { /* localStorage 不可の環境では何もしない */ }
+        })();
+    </script>
+</head>
+<body>
+<div class="app">
+<header class="app-header">
+    <div class="app-header-top">
+        <div class="app-header-leading"><a class="icon-btn" href="../../index.html" aria-label="アーカイブ一覧へ戻る" title="アーカイブ一覧へ戻る"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg></a></div>
+        <div class="app-brand"><span class="site-name">2026/12/26 (土)</span></div>
+        <div class="app-header-actions">
+            <button type="button" id="filter-open" class="icon-btn" aria-label="絞り込み" title="絞り込み"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon></svg><span class="filter-count" id="filter-count" hidden></span></button>
+            <button type="button" id="theme-toggle" class="icon-btn" aria-label="テーマを切り替える" title="テーマを切り替える"><span id="theme-icon">🌙</span></button>
+        </div>
+    </div>
+    <nav class="tab-bar" role="tablist" aria-label="表示切り替え" data-current-date="2026-12-26">
+        <a id="date-nav-newer" class="date-nav-btn is-disabled" aria-label="新しい日付のニュースへ" title="新しい日付のニュースへ" aria-disabled="true"><span aria-hidden="true">‹</span></a>
+        <div class="tab-bar-tabs">
+            <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" aria-controls="panel-articles" data-tab="articles">記事</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-events" data-tab="events">イベント</button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-books" data-tab="books">書籍</button>
+        </div>
+        <a id="date-nav-older" class="date-nav-btn is-disabled" aria-label="過去の日付のニュースへ" title="過去の日付のニュースへ" aria-disabled="true"><span aria-hidden="true">›</span></a>
+    </nav>
+</header>
+
+    <main class="app-main">
+        <section class="tab-panel is-active" id="panel-articles" role="tabpanel" data-panel="articles">
+        <nav class="media-toc" aria-label="メディア目次">
+            <div class="media-toc-inner"><a class="toc-chip" href="#media-8bf14d5c">Tech Blog Weekly</a><a class="toc-chip" href="#media-179faac7">Zenn</a><a class="toc-chip" href="#media-c48abbcc">Qiita</a><a class="toc-chip" href="#media-702f7c88">はてブIT（人気）</a><a class="toc-chip" href="#media-5be408ff">はてブIT（新着）</a><a class="toc-chip" href="#media-807ef3e7">DevelopersIO</a><a class="toc-chip" href="#media-71452a2d">gihyo.jp</a><a class="toc-chip" href="#media-46cf5c29">Publickey</a><a class="toc-chip" href="#media-e3454818">CodeZine</a><a class="toc-chip" href="#media-aa2f2940">InfoQ</a></div>
+        </nav>
+        <section class="highlights">
+            <div class="highlights-head">
+                <span class="highlights-title">12/26のハイライト</span>
+                <span class="highlights-note">複数メディアで話題</span>
+            </div>
+            <div class="highlight-cards">
+                <a class="highlight-card" href="https://zenn.dev/mixi/articles/3f3206091ff47f" target="_blank" rel="noopener">
+                    <span class="highlight-rank">1</span>
+                    <span class="highlight-body">
+                        <span class="highlight-title">モンスト DB の Aurora 移行奮闘記</span>
+                        <span class="highlight-meta">Zenn ・ 他3メディアで言及 ・ 昨日</span>
+                    </span>
+                </a>
+                <a class="highlight-card" href="https://zenn.dev/ubie_dev/articles/42b611fb439c4b" target="_blank" rel="noopener">
+                    <span class="highlight-rank">2</span>
+                    <span class="highlight-body">
+                        <span class="highlight-title">なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか</span>
+                        <span class="highlight-meta">Zenn ・ 他2メディアで言及 ・ 昨日</span>
+                    </span>
+                </a>
+                <a class="highlight-card" href="https://migawari-iv.hatenablog.com/entry/2026/12/25/213021" target="_blank" rel="noopener">
+                    <span class="highlight-rank">3</span>
+                    <span class="highlight-body">
+                        <span class="highlight-title">俺の飯のタネだったマルウェア解析の仕事はもうAIに奪われた気がする - 切られたしっぽ</span>
+                        <span class="highlight-meta">はてブIT（新着） ・ 他1メディアで言及 ・ 0:08</span>
+                    </span>
+                </a>
+            </div>
+        </section>
+        <section class="media-section" id="media-8bf14d5c">
+            <h2 class="media-heading">Tech Blog Weekly</h2>
+            <div class="media-rows">
+            <article class="article-row" id="row-9fd5f5e7" data-tags="クラウド,トラブルシューティング" role="button" tabindex="0" aria-expanded="false">
+                <div class="article-row-head">
+                    <h3 class="article-title">手順書のないAWSハンズオン！Jr. Champions主催「Serverless Quest on AWS」をゼネットで開催しました | Zenet Tech Blog</h3>
+                    <span class="article-time">0:00</span>
+                </div>
+                <div class="article-tags"><span class="tag-chip">クラウド</span><span class="tag-chip">トラブルシューティング</span></div>
+                <div class="article-detail">
+                    <div class="article-detail-inner">
+                        <p class="article-summary">AWS初心者でも楽しめるサーバーレス障害対応ハンズオン「Serverless Quest on AWS」のイベントレポート。会社を越えたジュニチャンメンバーでの企画・運営の舞台裏や、参加者の反応をお届けします。</p>
+                        <div class="article-actions">
+                            <a class="btn btn-primary" href="https://media.zenet-web.co.jp/entry/2026/12/26/000000" target="_blank" rel="noopener">記事を読む ↗</a>
+                            <button type="button" class="btn btn-ghost js-share" data-share-url="https://media.zenet-web.co.jp/entry/2026/12/26/000000" data-share-title="手順書のないAWSハンズオン！Jr. Champions主催「Serverless Quest on AWS」をゼネットで開催しました | Zenet Tech Blog">共有</button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="article-row" id="row-08c44b1a" data-tags="キャリア・組織" role="button" tabindex="0" aria-expanded="false">
+                <div class="article-row-head">
+                    <h3 class="article-title">聖夜にオレのM5 MacStudioはErgoの夢を見るか？ | サーバーワークスエンジニアブログ</h3>
+                    <span class="article-time">昨日</span>
+                </div>
+                <div class="article-tags"><span class="tag-chip">キャリア・組織</span></div>
+                <div class="article-detail">
+                    <div class="article-detail-inner">
+                        <p class="article-summary">こんにちは。AIに脳を焼かれっぱなしのAIエンジニア、大石です。 いやー、ついにAWSからもオープンウェイトモデル Ergoがでましたね！私は発表の瞬間re:Inventの会場にいたんですが、これはさすがにワクワクしました。</p>
+                        <div class="article-actions">
+                            <a class="btn btn-primary" href="https://blog.serverworks.co.jp/ergo-with-macstudio" target="_blank" rel="noopener">記事を読む ↗</a>
+                            <button type="button" class="btn btn-ghost js-share" data-share-url="https://blog.serverworks.co.jp/ergo-with-macstudio" data-share-title="聖夜にオレのM5 MacStudioはErgoの夢を見るか？ | サーバーワークスエンジニアブログ">共有</button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="article-row" id="row-d67a5ed8" data-tags="AI・機械学習" role="button" tabindex="0" aria-expanded="false">
+                <div class="article-row-head">
+                    <h3 class="article-title">GPT-6.3 Astra をサンプラーにして、HipHop のビートを作る | ソフトバンク株式会社_satto開発チームのフィード</h3>
+                    <span class="article-time">昨日</span>
+                </div>
+                <div class="article-tags"><span class="tag-chip">AI・機械学習</span></div>
+                <div class="article-detail">
+                    <div class="article-detail-inner">
+                        <p class="article-summary">satto 技術責任者の田口（@yuki_taguchi）です。satto アドベントカレンダー 2026 の最終日を担当します。 GPT-6.3 Astra がリリースされてから、僕のタイムラインには動画やゲームを作ったという投稿が連日流れてきます。</p>
+                        <div class="article-actions">
+                            <a class="btn btn-primary" href="https://zenn.dev/satto_workspace/articles/efc1841b184850" target="_blank" rel="noopener">記事を読む ↗</a>
+                            <button type="button" class="btn btn-ghost js-share" data-share-url="https://zenn.dev/satto_workspace/articles/efc1841b184850" data-share-title="GPT-6.3 Astra をサンプラーにして、HipHop のビートを作る | ソフトバンク株式会社_satto開発チームのフィード">共有</button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            </div>
+        </section>
+        <section class="media-section" id="media-179faac7">
+            <h2 class="media-heading">Zenn</h2>
+            <div class="media-rows">
+            <article class="article-row" id="row-28d7ab0c" data-tags="AI・機械学習,DevOps" role="button" tabindex="0" aria-expanded="false">
+                <div class="article-row-head">
+                    <h3 class="article-title">CI/CD をコツコツ改善したら、半分の時間になった</h3>
+                    <span class="article-time">昨日</span>
+                </div>
+                <div class="article-tags"><span class="tag-chip">AI・機械学習</span><span class="tag-chip">DevOps</span></div>
+                <div class="article-detail">
+                    <div class="article-detail-inner">
+                        <p class="article-summary">MyVision で EM をしている@_necocoaです。日々ゴリゴリ開発しています。 今月のテーマはサブプロジェクトをいかに片手間に AI でやらせておくかでした。 ちょうど CI/CD のフラストレーションがたまってきたので、それらを改善した成果発表です！</p>
+                        <div class="article-actions">
+                            <a class="btn btn-primary" href="https://zenn.dev/my_vision/articles/2026-ci-improvement" target="_blank" rel="noopener">記事を読む ↗</a>
+                            <button type="button" class="btn btn-ghost js-share" data-share-url="https://zenn.dev/my_vision/articles/2026-ci-improvement" data-share-title="CI/CD をコツコツ改善したら、半分の時間になった">共有</button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="article-row" id="row-8b0fb2ee" data-tags="AI・機械学習,キャリア・組織" role="button" tabindex="0" aria-expanded="false">
+                <div class="article-row-head">
+                    <h3 class="article-title">AI時代のエンジニアのキャリアを考える: 計算をやめた人間は、何をするようになったか</h3>
+                    <span class="article-time">昨日</span>
+                </div>
+                <div class="article-tags"><span class="tag-chip">AI・機械学習</span><span class="tag-chip">キャリア・組織</span></div>
+                <div class="article-detail">
+                    <div class="article-detail-inner">
+                        <p class="article-summary">この記事は Deep Groove Product &amp; Tech アドベントカレンダー 2026 の25日目、最終日の記事です。 AI がコードを書くようになったいま、エンジニアはどんなキャリアを描けばよいのか。計算機の歴史を手がかりに考えます。</p>
+                        <div class="article-actions">
+                            <a class="btn btn-primary" href="https://zenn.dev/deepgroove_blog/articles/89eb867105ef99" target="_blank" rel="noopener">記事を読む ↗</a>
+                            <button type="button" class="btn btn-ghost js-share" data-share-url="https://zenn.dev/deepgroove_blog/articles/89eb867105ef99" data-share-title="AI時代のエンジニアのキャリアを考える: 計算をやめた人間は、何をするようになったか">共有</button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="article-row" id="row-f937afee" data-tags="AI・機械学習,UI/UX,OS・システム" role="button" tabindex="0" aria-expanded="false">
+                <div class="article-row-head">
+                    <h3 class="article-title">デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった</h3>
+                    <span class="article-time">昨日</span>
+                </div>
+                <div class="article-tags"><span class="tag-chip">AI・機械学習</span><span class="tag-chip">UI/UX</span></div>
+                <div class="article-detail">
+                    <div class="article-detail-inner">
+                        <p class="article-summary">デジタル庁デザインシステムは、2026年12月4日時点のサイト（v2.18.3）で確認しています。β版のため、内容は随時更新されます。 色はとても曖昧なもので、RGB の微妙な違いは見た目でなかなか気づけず、感覚的なところがあります。</p>
+                        <div class="article-actions">
+                            <a class="btn btn-primary" href="https://zenn.dev/gixo/articles/ai-digital-design-system" target="_blank" rel="noopener">記事を読む ↗</a>
+                            <button type="button" class="btn btn-ghost js-share" data-share-url="https://zenn.dev/gixo/articles/ai-digital-design-system" data-share-title="デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった">共有</button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            </div>
+        </section>
+        <section class="media-section" id="media-c48abbcc">
+            <h2 class="media-heading">Qiita</h2>
+            <div class="media-rows">
+            <article class="article-row" id="row-9e6de19e" data-tags="AI・機械学習" role="button" tabindex="0" aria-expanded="false">
+                <div class="article-row-head">
+                    <h3 class="article-title">技術者倫理のないバイブコーダー増えすぎじゃないですか？？</h3>
+                    <span class="article-time">3日前</span>
+                </div>
+                <div class="article-tags"><span class="tag-chip">AI・機械学習</span></div>
+                <div class="article-detail">
+                    <div class="article-detail-inner">
+                        <div class="article-summary article-summary-ai"><span class="ai-summary-label" title="AIによる自動要約">AI要約</span><p class="article-summary-topic">AI開発の普及に伴う技術者倫理の課題とリスク</p><ul class="article-summary-lines"><li>AIの普及により短期間で個人開発を行う人が急増している現状を指摘している。</li><li>個人情報の流出や法的な届出の未了など、技術者倫理に反するグレーな事例を分類している。</li><li>教育や事前確認の徹底により、法的・社会的リスクを軽減する必要性を訴えている。</li></ul></div>
+                        <div class="article-actions">
+                            <a class="btn btn-primary" href="https://qiita.com/Michinosuke/items/beec25c79b2183e32cb9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" target="_blank" rel="noopener">記事を読む ↗</a>
+                            <button type="button" class="btn btn-ghost js-share" data-share-url="https://qiita.com/Michinosuke/items/beec25c79b2183e32cb9?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" data-share-title="技術者倫理のないバイブコーダー増えすぎじゃないですか？？">共有</button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="article-row" id="row-22d4e103" data-tags="AI・機械学習,アルゴリズム・数学,キャリア・組織" role="button" tabindex="0" aria-expanded="false">
+                <div class="article-row-head">
+                    <h3 class="article-title">Claude × Blender でクリスマスの 3D イラストを作る（スキル配布あり）</h3>
+                    <span class="article-time">昨日</span>
+                </div>
+                <div class="article-tags"><span class="tag-chip">AI・機械学習</span><span class="tag-chip">アルゴリズム・数学</span></div>
+                <div class="article-detail">
+                    <div class="article-detail-inner">
+                        <p class="article-summary">Happy Holidays! 🎉🎉🎉 こんにちは、Sapeet のアルゴリズム・エンジニアの西田です。私の趣味の一つは Blender での 3D 制作です。しかし、忙しい現代人がまとまった時間を取るのは中々難しく、一つの制作物に沢山の時間は掛けられない状況でした。 ...</p>
+                        <div class="article-actions">
+                            <a class="btn btn-primary" href="https://qiita.com/akimasanishida/items/939e53a56625661ce052?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" target="_blank" rel="noopener">記事を読む ↗</a>
+                            <button type="button" class="btn btn-ghost js-share" data-share-url="https://qiita.com/akimasanishida/items/939e53a56625661ce052?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" data-share-title="Claude × Blender でクリスマスの 3D イラストを作る（スキル配布あり）">共有</button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="article-row" id="row-24ea91d7" data-tags="その他" role="button" tabindex="0" aria-expanded="false">
+                <div class="article-row-head">
+                    <h3 class="article-title">【アドカレ完走】アウトプット苦手な新卒1年目が、28本書いて週間1位になった発信を続けるコツ</h3>
+                    <span class="article-time">昨日</span>
+                </div>
+                <div class="article-tags"><span class="tag-chip">その他</span></div>
+                <div class="article-detail">
+                    <div class="article-detail-inner">
+                        <p class="article-summary">はじめに この記事は、KDDIアイレット株式会社 Advent Calendar 2026の25日目、最終日の記事です。初めてのアドベントカレンダーを、この記事で完走します。 10月にQiitaへ1本目の記事を出してから、この記事で29本目になりました。 ありがたいことに...</p>
+                        <div class="article-actions">
+                            <a class="btn btn-primary" href="https://qiita.com/KyoyaNishida/items/fd3fb354f9011a1ba3dc?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" target="_blank" rel="noopener">記事を読む ↗</a>
+                            <button type="button" class="btn btn-ghost js-share" data-share-url="https://qiita.com/KyoyaNishida/items/fd3fb354f9011a1ba3dc?utm_campaign=popular_items&amp;utm_medium=feed&amp;utm_source=popular_items" data-share-title="【アドカレ完走】アウトプット苦手な新卒1年目が、28本書いて週間1位になった発信を続けるコツ">共有</button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            </div>
+        </section>
+        <section class="media-section" id="media-702f7c88">
+            <h2 class="media-heading">はてなブックマーク - IT（人気）</h2>
+            <div class="media-rows">
+            <article class="article-row" id="row-ea0de3cd" data-tags="プログラミング,OS・システム" role="button" tabindex="0" aria-expanded="false">
+                <div class="article-row-head">
+                    <h3 class="article-title">無料日本語IME「Exner日本語入力」がリリース、AIが直前の入力から文脈に沿った漢字を提案／かな漢字変換専用の自作AIモデルがCPUで高速動作、Windows/macOS/Linuxに対応</h3>
+                    <span class="article-time">昨日</span>
+                </div>
+                <div class="article-tags"><span class="tag-chip">プログラミング</span><span class="tag-chip">OS・システム</span></div>
+                <div class="article-detail">
+                    <div class="article-detail-inner">
+                        <div class="article-actions">
+                            <a class="btn btn-primary" href="https://forest.watch.impress.co.jp/docs/news/2168153.html" target="_blank" rel="noopener">記事を読む ↗</a>
+                            <button type="button" class="btn btn-ghost js-share" data-share-url="https://forest.watch.impress.co.jp/docs/news/2168153.html" data-share-title="無料日本語IME「Exner日本語入力」がリリース、AIが直前の入力から文脈に沿った漢字を提案／かな漢字変換専用の自作AIモデルがCPUで高速動作、Windows/macOS/Linuxに対応">共有</button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="article-row" id="row-8acfc056" data-tags="セキュリティ" role="button" tabindex="0" aria-expanded="false">
+                <div class="article-row-head">
+                    <h3 class="article-title">【緊急・重要】緊急セキュリティ対応による「Google Authenticator」廃止のお知らせ | 楽天ウォレット</h3>
+                    <span class="article-time">昨日</span>
+                </div>
+                <div class="article-tags"><span class="tag-chip">セキュリティ</span></div>
+                <div class="article-detail">
+                    <div class="article-detail-inner">
+                        <p class="article-summary">平素より「楽天ウォレット」をご利用いただき、誠にありがとうございます。 当社では、昨今の暗号資産取引をめぐるセキュリティ環境の急激な変化を鑑み、お客様の大切な資産を不正アクセス等のリスクから守るため、認証基盤を「パスキー認証」へ完全移行することといたしました。</p>
+                        <div class="article-actions">
+                            <a class="btn btn-primary" href="https://www.rakuten-wallet.co.jp/news/2026/122404/" target="_blank" rel="noopener">記事を読む ↗</a>
+                            <button type="button" class="btn btn-ghost js-share" data-share-url="https://www.rakuten-wallet.co.jp/news/2026/122404/" data-share-title="【緊急・重要】緊急セキュリティ対応による「Google Authenticator」廃止のお知らせ | 楽天ウォレット">共有</button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="article-row" id="row-80c366f3" data-tags="その他" role="button" tabindex="0" aria-expanded="false">
+                <div class="article-row-head">
+                    <h3 class="article-title">Z世代は飲み会に来なくてどうやってAIと戦うつもりなの？｜✹✹☆</h3>
+                    <span class="article-time">昨日</span>
+                </div>
+                <div class="article-tags"><span class="tag-chip">その他</span></div>
+                <div class="article-detail">
+                    <div class="article-detail-inner">
+                        <p class="article-summary">最近、Xで職場の飲み会に参加するべきか否かという話が盛り上がっている。勤務時間外にわざわざ自分のお金を払ってまで上司や先輩と飲みたくない、仕事は勤務時間内にきちんとやっているのだから問題ない、という意見も多い。</p>
+                        <div class="article-actions">
+                            <a class="btn btn-primary" href="https://note.com/mul73/n/n08ef10fec121" target="_blank" rel="noopener">記事を読む ↗</a>
+                            <button type="button" class="btn btn-ghost js-share" data-share-url="https://note.com/mul73/n/n08ef10fec121" data-share-title="Z世代は飲み会に来なくてどうやってAIと戦うつもりなの？｜✹✹☆">共有</button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            </div>
+        </section>
+        <section class="media-section" id="media-5be408ff">
+            <h2 class="media-heading">はてなブックマーク - IT（新着）</h2>
+            <div class="media-rows">
+            <article class="article-row" id="row-4884b1d9" data-tags="その他" role="button" tabindex="0" aria-expanded="false">
+                <div class="article-row-head">
+                    <h3 class="article-title">一般的な光学ドライブでCDや片面一層のDVD・Blu-rayの記録面に目に見える画像を焼き付けられる「Disc Image Studio」</h3>
+                    <span class="article-time">昨日</span>
+                </div>
+                <div class="article-tags"><span class="tag-chip">その他</span></div>
+                <div class="article-detail">
+                    <div class="article-detail-inner">
+                        <p class="article-summary">光ディスクの盤面にイラストや文字を焼き付けるには、かつて専用ドライブや専用メディアが必要でした。そこでレーザーで信号を刻む物理層規格に沿って書き込み用データを生成し、一般的な光学ドライブと通常のCDや片面一層のDVD・Blu-rayだけで記録面に目に見える画像を描き出せるほか、通…</p>
+                        <div class="article-actions">
+                            <a class="btn btn-primary" href="https://gigazine.net/news/20261225-disc-image-studio/" target="_blank" rel="noopener">記事を読む ↗</a>
+                            <button type="button" class="btn btn-ghost js-share" data-share-url="https://gigazine.net/news/20261225-disc-image-studio/" data-share-title="一般的な光学ドライブでCDや片面一層のDVD・Blu-rayの記録面に目に見える画像を焼き付けられる「Disc Image Studio」">共有</button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="article-row" id="row-54d324d7" data-tags="その他" role="button" tabindex="0" aria-expanded="false">
+                <div class="article-row-head">
+                    <h3 class="article-title">ドスパラ運営のサードウェーブ、727万人分の個人情報漏洩の可能性。不正アクセスで</h3>
+                    <span class="article-time">昨日</span>
+                </div>
+                <div class="article-tags"><span class="tag-chip">その他</span></div>
+                <div class="article-detail">
+                    <div class="article-detail-inner">
+                        <div class="article-actions">
+                            <a class="btn btn-primary" href="https://pc.watch.impress.co.jp/docs/news/2167992.html" target="_blank" rel="noopener">記事を読む ↗</a>
+                            <button type="button" class="btn btn-ghost js-share" data-share-url="https://pc.watch.impress.co.jp/docs/news/2167992.html" data-share-title="ドスパラ運営のサードウェーブ、727万人分の個人情報漏洩の可能性。不正アクセスで">共有</button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="article-row" id="row-f45d2463" data-tags="キャリア・組織" role="button" tabindex="0" aria-expanded="false">
+                <div class="article-row-head">
+                    <h3 class="article-title">仕事のないソフトウェアエンジニアの一年｜ayakix</h3>
+                    <span class="article-time">昨日</span>
+                </div>
+                <div class="article-tags"><span class="tag-chip">キャリア・組織</span></div>
+                <div class="article-detail">
+                    <div class="article-detail-inner">
+                        <p class="article-summary">この記事は「エンジニアと人生 Advent Calendar 2026」の7日目の記事です。 この一年、AIの台頭により、「我々は近いうちに仕事がなくなるのではないか？」という話をソフトウェアエンジニア同士でしたことがある方も多いのではないでしょうか？</p>
+                        <div class="article-actions">
+                            <a class="btn btn-primary" href="https://note.com/ayakix/n/n2343f3fd7959" target="_blank" rel="noopener">記事を読む ↗</a>
+                            <button type="button" class="btn btn-ghost js-share" data-share-url="https://note.com/ayakix/n/n2343f3fd7959" data-share-title="仕事のないソフトウェアエンジニアの一年｜ayakix">共有</button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            </div>
+        </section>
+        <section class="media-section" id="media-807ef3e7">
+            <h2 class="media-heading">DevelopersIO</h2>
+            <div class="media-rows">
+            <article class="article-row" id="row-ac399bca" data-tags="その他" role="button" tabindex="0" aria-expanded="false">
+                <div class="article-row-head">
+                    <h3 class="article-title">OllamaとLiveKit Agentsで、日本語で話せる音声エージェントをMacで動かす</h3>
+                    <span class="article-time">1:41</span>
+                </div>
+                <div class="article-tags"><span class="tag-chip">その他</span></div>
+                <div class="article-detail">
+                    <div class="article-detail-inner">
+                        <p class="article-summary">Ollamaで動かすGemma 4とLiveKit Agentsで、日本語で話せる音声エージェントをMacで動かしました。LiveKit Cloudへの登録は不要で、音声認識と音声合成はElevenLabsです。エージェントが会話に入ってこない原因の見分け方も整理します。</p>
+                        <div class="article-actions">
+                            <a class="btn btn-primary" href="https://dev.classmethod.jp/articles/ollama-livekit-agents-japanese-voice/" target="_blank" rel="noopener">記事を読む ↗</a>
+                            <button type="button" class="btn btn-ghost js-share" data-share-url="https://dev.classmethod.jp/articles/ollama-livekit-agents-japanese-voice/" data-share-title="OllamaとLiveKit Agentsで、日本語で話せる音声エージェントをMacで動かす">共有</button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="article-row" id="row-f2390cc4" data-tags="AI・機械学習" role="button" tabindex="0" aria-expanded="false">
+                <div class="article-row-head">
+                    <h3 class="article-title">[レポート] Amazon Bedrock Gateway と smart routing で生成 AI の利用者・モデル・コストを管理する #AWSreInvent</h3>
+                    <span class="article-time">昨日</span>
+                </div>
+                <div class="article-tags"><span class="tag-chip">AI・機械学習</span></div>
+                <div class="article-detail">
+                    <div class="article-detail-inner">
+                        <p class="article-summary">Amazon Bedrock Gatewayとsmart routingをre:Invent 2026のセッションから解説。誰がどのモデルをいくら使うかをコード変更なしで管理し、簡単な依頼は安価なモデルへ自動で振り分けて生成AIのコストを抑えます。</p>
+                        <div class="article-actions">
+                            <a class="btn btn-primary" href="https://dev.classmethod.jp/articles/20261225-aws-reinvent-2026-aim2218/" target="_blank" rel="noopener">記事を読む ↗</a>
+                            <button type="button" class="btn btn-ghost js-share" data-share-url="https://dev.classmethod.jp/articles/20261225-aws-reinvent-2026-aim2218/" data-share-title="[レポート] Amazon Bedrock Gateway と smart routing で生成 AI の利用者・モデル・コストを管理する #AWSreInvent">共有</button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="article-row" id="row-9319f7ce" data-tags="ゲーム開発" role="button" tabindex="0" aria-expanded="false">
+                <div class="article-row-head">
+                    <h3 class="article-title">Databricks Unity Catalog のアクセス制御(権限・row filter / column mask・ABAC)を Free Edition で試してみた</h3>
+                    <span class="article-time">昨日</span>
+                </div>
+                <div class="article-tags"><span class="tag-chip">ゲーム開発</span></div>
+                <div class="article-detail">
+                    <div class="article-detail-inner">
+                        <p class="article-summary">Unity Catalog のアクセス制御について、権限付与から ABAC policy までを実際に手を動かして確認してみました。</p>
+                        <div class="article-actions">
+                            <a class="btn btn-primary" href="https://dev.classmethod.jp/articles/databricks-unity-catalog-access-control-free-edition/" target="_blank" rel="noopener">記事を読む ↗</a>
+                            <button type="button" class="btn btn-ghost js-share" data-share-url="https://dev.classmethod.jp/articles/databricks-unity-catalog-access-control-free-edition/" data-share-title="Databricks Unity Catalog のアクセス制御(権限・row filter / column mask・ABAC)を Free Edition で試してみた">共有</button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            </div>
+        </section>
+        <section class="media-section" id="media-71452a2d">
+            <h2 class="media-heading">gihyo.jp</h2>
+            <div class="media-rows">
+            <article class="article-row" id="row-e89cd2e2" data-tags="その他" role="button" tabindex="0" aria-expanded="false">
+                <div class="article-row-head">
+                    <h3 class="article-title">OpenTypeの字形置換や位置調整を応用したフォントが相次いで登場 ——AIっぽい表現やスペルミスに下線、Markdownを整形、英単語を猫の鳴き声に。個人情報を画面上でマスクするものや、Luaのコードを実行するものも</h3>
+                    <span class="article-time">昨日</span>
+                </div>
+                <div class="article-tags"><span class="tag-chip">その他</span></div>
+                <div class="article-detail">
+                    <div class="article-detail-inner">
+                        <p class="article-summary">12月23日から25日にかけて、OpenTypeを応用したフォントのデモが相次いでXに投稿された。AIっぽい英語表現に波線を引く「Slop Sans」や、Luaのコードを実行する「Moonotype」などを紹介する。</p>
+                        <div class="article-actions">
+                            <a class="btn btn-primary" href="https://gihyo.jp/article/2026/12/opentype-font-experiments?utm_source=feed" target="_blank" rel="noopener">記事を読む ↗</a>
+                            <button type="button" class="btn btn-ghost js-share" data-share-url="https://gihyo.jp/article/2026/12/opentype-font-experiments?utm_source=feed" data-share-title="OpenTypeの字形置換や位置調整を応用したフォントが相次いで登場 ——AIっぽい表現やスペルミスに下線、Markdownを整形、英単語を猫の鳴き声に。個人情報を画面上でマスクするものや、Luaのコードを実行するものも">共有</button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="article-row" id="row-e0af33f4" data-tags="プログラミング,ハードウェア・IoT,OS・システム" role="button" tabindex="0" aria-expanded="false">
+                <div class="article-row-head">
+                    <h3 class="article-title">40年以上前の端末を最新Debianにつないだらsystemdが勝手に情報を送信していた話 ―Debian開発者が遭遇した“新旧技術の接触事故”</h3>
+                    <span class="article-time">昨日</span>
+                </div>
+                <div class="article-tags"><span class="tag-chip">プログラミング</span><span class="tag-chip">ハードウェア・IoT</span></div>
+                <div class="article-detail">
+                    <div class="article-detail-inner">
+                        <p class="article-summary">Linuxカーネルは現在、32ビットCPUに代表される古いハードウェアサポートの削除やコード整理が進んでいるが、一方でその反対側の世界にいる人々 ―レガシーハードウェアを動かし続けることに熱意をもって取り組んでいる人々が現代のソフトウェアにひそむ暗黙の前提や互換性の問題をあぶり出…</p>
+                        <div class="article-actions">
+                            <a class="btn btn-primary" href="https://gihyo.jp/article/2026/12/daily-linux-261225?utm_source=feed" target="_blank" rel="noopener">記事を読む ↗</a>
+                            <button type="button" class="btn btn-ghost js-share" data-share-url="https://gihyo.jp/article/2026/12/daily-linux-261225?utm_source=feed" data-share-title="40年以上前の端末を最新Debianにつないだらsystemdが勝手に情報を送信していた話 ―Debian開発者が遭遇した“新旧技術の接触事故”">共有</button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="article-row" id="row-db5b859f" data-tags="プログラミング" role="button" tabindex="0" aria-expanded="false">
+                <div class="article-row-head">
+                    <h3 class="article-title">Rust 1.101.0リリース ―Cargoのプロファイル設定、関数単位の最適化設定を追加</h3>
+                    <span class="article-time">昨日</span>
+                </div>
+                <div class="article-tags"><span class="tag-chip">プログラミング</span></div>
+                <div class="article-detail">
+                    <div class="article-detail-inner">
+                        <p class="article-summary">Rustリリースチームは2026年12月24日、プログラミング言語Rustの新バージョンRust 1.101.0をリリースした。</p>
+                        <div class="article-actions">
+                            <a class="btn btn-primary" href="https://gihyo.jp/article/2026/12/Rust-1.101.0?utm_source=feed" target="_blank" rel="noopener">記事を読む ↗</a>
+                            <button type="button" class="btn btn-ghost js-share" data-share-url="https://gihyo.jp/article/2026/12/Rust-1.101.0?utm_source=feed" data-share-title="Rust 1.101.0リリース ―Cargoのプロファイル設定、関数単位の最適化設定を追加">共有</button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            </div>
+        </section>
+        <section class="media-section" id="media-46cf5c29">
+            <h2 class="media-heading">Publickey</h2>
+            <div class="media-rows">
+            <article class="article-row" id="row-a32b34c1" data-tags="その他" role="button" tabindex="0" aria-expanded="false">
+                <div class="article-row-head">
+                    <h3 class="article-title">2026年にPublickeyでよく読まれた記事はどれ？ 年間人気記事トップ10発表！</h3>
+                    <span class="article-time">2日前</span>
+                </div>
+                <div class="article-tags"><span class="tag-chip">その他</span></div>
+                <div class="article-detail">
+                    <div class="article-detail-inner">
+                        <div class="article-summary article-summary-ai"><span class="ai-summary-label" title="AIによる自動要約">AI要約</span><p class="article-summary-topic">Publickeyの2026年年間人気記事トップ10の発表</p><ul class="article-summary-lines"><li>Publickeyで2026年に最も読まれた年間人気記事トップ10が発表された。</li><li>上位にはMicrosoft Build 2026に関連するWindowsのLinux機能強化などの記事がランクインした。</li><li>オープンソースプロジェクトの持続可能性や開発環境に関する記事も多く読者から注目を集めた。</li></ul></div>
+                        <div class="article-actions">
+                            <a class="btn btn-primary" href="https://www.publickey1.jp/blog/26/2026publickey_10.html" target="_blank" rel="noopener">記事を読む ↗</a>
+                            <button type="button" class="btn btn-ghost js-share" data-share-url="https://www.publickey1.jp/blog/26/2026publickey_10.html" data-share-title="2026年にPublickeyでよく読まれた記事はどれ？ 年間人気記事トップ10発表！">共有</button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="article-row" id="row-74a14033" data-tags="AI・機械学習" role="button" tabindex="0" aria-expanded="false">
+                <div class="article-row-head">
+                    <h3 class="article-title">国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所</h3>
+                    <span class="article-time">2日前</span>
+                </div>
+                <div class="article-tags"><span class="tag-chip">AI・機械学習</span></div>
+                <div class="article-detail">
+                    <div class="article-detail-inner">
+                        <div class="article-summary article-summary-ai"><span class="ai-summary-label" title="AIによる自動要約">AI要約</span><p class="article-summary-topic">国内企業における生成AIの活用状況に関する調査結果</p><ul class="article-summary-lines"><li>矢野経済研究所の調査によると、国内企業の生成AI活用率は全社導入が30.4%、一部部署が42.4%となった。</li><li>2023年の調査と比較して3年間で利用企業が急増し、全社的な導入が進んでいることが示された。</li><li>今後はSIerなどのシステムインテグレーターが果たす役割や、導入企業への定着支援が重要になると予測されている。</li></ul></div>
+                        <div class="article-actions">
+                            <a class="btn btn-primary" href="https://www.publickey1.jp/blog/26/ai3040.html" target="_blank" rel="noopener">記事を読む ↗</a>
+                            <button type="button" class="btn btn-ghost js-share" data-share-url="https://www.publickey1.jp/blog/26/ai3040.html" data-share-title="国内企業で生成AIを全社的に活用しているのは全体の30％、一部の部署での活用は40％。矢野経済研究所">共有</button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="article-row" id="row-68c6db4a" data-tags="クラウド,データベース" role="button" tabindex="0" aria-expanded="false">
+                <div class="article-row-head">
+                    <h3 class="article-title">Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に</h3>
+                    <span class="article-time">3日前</span>
+                </div>
+                <div class="article-tags"><span class="tag-chip">クラウド</span><span class="tag-chip">データベース</span></div>
+                <div class="article-detail">
+                    <div class="article-detail-inner">
+                        <div class="article-summary article-summary-ai"><span class="ai-summary-label" title="AIによる自動要約">AI要約</span><p class="article-summary-topic">Amazon Aurora DSQLのナノ秒単位でのPITR機能</p><ul class="article-summary-lines"><li>Amazon Aurora DSQLでナノ秒単位の時刻指定ができるPITRが利用可能に。</li><li>最大35日前までの任意の時刻へデータベースを復元でき、誤操作などの対策に有効。</li><li>復元時は既存クラスターを上書きせず、新しく作成したクラスター上でデータを復旧する。</li></ul></div>
+                        <div class="article-actions">
+                            <a class="btn btn-primary" href="https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html" target="_blank" rel="noopener">記事を読む ↗</a>
+                            <button type="button" class="btn btn-ghost js-share" data-share-url="https://www.publickey1.jp/blog/26/amazon_aurora_dsql.html" data-share-title="Amazon Aurora DSQL、ナノ秒単位で時刻指定できる「ポイントインタイムリカバリ」が利用可能に">共有</button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            </div>
+        </section>
+        <section class="media-section" id="media-e3454818">
+            <h2 class="media-heading">CodeZine</h2>
+            <div class="media-rows">
+            <article class="article-row" id="row-2fcd1f60" data-tags="その他" role="button" tabindex="0" aria-expanded="false">
+                <div class="article-row-head">
+                    <h3 class="article-title">Developers Summitの講演資料・レポート・動画を横断検索、「デブサミライブラリー」公開</h3>
+                    <span class="article-time">昨日</span>
+                </div>
+                <div class="article-tags"><span class="tag-chip">その他</span></div>
+                <div class="article-detail">
+                    <div class="article-detail-inner">
+                        <div class="article-actions">
+                            <a class="btn btn-primary" href="https://codezine.jp/article/detail/30841" target="_blank" rel="noopener">記事を読む ↗</a>
+                            <button type="button" class="btn btn-ghost js-share" data-share-url="https://codezine.jp/article/detail/30841" data-share-title="Developers Summitの講演資料・レポート・動画を横断検索、「デブサミライブラリー」公開">共有</button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="article-row" id="row-84f1dce5" data-tags="コーディング支援" role="button" tabindex="0" aria-expanded="false">
+                <div class="article-row-head">
+                    <h3 class="article-title">Perplexity、複数モデルを切り替えられるAIコーディングエージェントを提供開始</h3>
+                    <span class="article-time">昨日</span>
+                </div>
+                <div class="article-tags"><span class="tag-chip">コーディング支援</span></div>
+                <div class="article-detail">
+                    <div class="article-detail-inner">
+                        <div class="article-actions">
+                            <a class="btn btn-primary" href="https://codezine.jp/article/detail/30842" target="_blank" rel="noopener">記事を読む ↗</a>
+                            <button type="button" class="btn btn-ghost js-share" data-share-url="https://codezine.jp/article/detail/30842" data-share-title="Perplexity、複数モデルを切り替えられるAIコーディングエージェントを提供開始">共有</button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="article-row" id="row-51201ada" data-tags="その他" role="button" tabindex="0" aria-expanded="false">
+                <div class="article-row-head">
+                    <h3 class="article-title">Google Vidsにナレーション用の地域別音声が186種追加、84言語・47地域に対応</h3>
+                    <span class="article-time">昨日</span>
+                </div>
+                <div class="article-tags"><span class="tag-chip">その他</span></div>
+                <div class="article-detail">
+                    <div class="article-detail-inner">
+                        <div class="article-actions">
+                            <a class="btn btn-primary" href="https://codezine.jp/article/detail/30802" target="_blank" rel="noopener">記事を読む ↗</a>
+                            <button type="button" class="btn btn-ghost js-share" data-share-url="https://codezine.jp/article/detail/30802" data-share-title="Google Vidsにナレーション用の地域別音声が186種追加、84言語・47地域に対応">共有</button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            </div>
+        </section>
+        <section class="media-section" id="media-aa2f2940">
+            <h2 class="media-heading">InfoQ Japan</h2>
+            <div class="media-rows">
+            <article class="article-row" id="row-3023ffbc" data-tags="ツール紹介,コーディング支援,オープンソース,OS・システム" role="button" tabindex="0" aria-expanded="false">
+                <div class="article-row-head">
+                    <h3 class="article-title">AWSがKiro Crewをオープンソース化、非同期コーディングエージェント用</h3>
+                    <span class="article-time">昨日</span>
+                </div>
+                <div class="article-tags"><span class="tag-chip">ツール紹介</span><span class="tag-chip">コーディング支援</span></div>
+                <div class="article-detail">
+                    <div class="article-detail-inner">
+                        <p class="article-summary">Amazonは最近、セッション、ツール、タスクに跨って複数のKiroコーディングエージェントを実行するためのオープンソースシステム、Kiro Crewを発表した。</p>
+                        <div class="article-actions">
+                            <a class="btn btn-primary" href="https://www.infoq.com/jp/news/2026/12/kiro-crew-coding-agents/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener">記事を読む ↗</a>
+                            <button type="button" class="btn btn-ghost js-share" data-share-url="https://www.infoq.com/jp/news/2026/12/kiro-crew-coding-agents/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" data-share-title="AWSがKiro Crewをオープンソース化、非同期コーディングエージェント用">共有</button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="article-row" id="row-e278b6f7" data-tags="Web開発,クラウド,プログラミング,技術発表・LT,コーディング支援,UI/UX" role="button" tabindex="0" aria-expanded="false">
+                <div class="article-row-head">
+                    <h3 class="article-title">Cloudflare、ストレージ要件の削減に向けキャッシュトランスコーディングを試験中</h3>
+                    <span class="article-time">昨日</span>
+                </div>
+                <div class="article-tags"><span class="tag-chip">Web開発</span><span class="tag-chip">クラウド</span></div>
+                <div class="article-detail">
+                    <div class="article-detail-inner">
+                        <p class="article-summary">Cloudflareは最近、主にHTML、JSON、CSS、JavaScriptなどの非圧縮テキストについて、ディスクに保存する前にZstandardを使用して対象となるキャッシュコンテンツを圧縮するCache Transcodingと呼ばれるプロトタイプについて説明した。</p>
+                        <div class="article-actions">
+                            <a class="btn btn-primary" href="https://www.infoq.com/jp/news/2026/12/cloudflare-cache-transcoding/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener">記事を読む ↗</a>
+                            <button type="button" class="btn btn-ghost js-share" data-share-url="https://www.infoq.com/jp/news/2026/12/cloudflare-cache-transcoding/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" data-share-title="Cloudflare、ストレージ要件の削減に向けキャッシュトランスコーディングを試験中">共有</button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            <article class="article-row" id="row-6e703a7f" data-tags="ツール紹介,オープンソース" role="button" tabindex="0" aria-expanded="false">
+                <div class="article-row-head">
+                    <h3 class="article-title">OpenClaw 2.0がリリース、セットアップを簡素化しエージェントの共同作業に対応</h3>
+                    <span class="article-time">2日前</span>
+                </div>
+                <div class="article-tags"><span class="tag-chip">ツール紹介</span><span class="tag-chip">オープンソース</span></div>
+                <div class="article-detail">
+                    <div class="article-detail-inner">
+                        <div class="article-summary article-summary-ai"><span class="ai-summary-label" title="AIによる自動要約">AI要約</span><p class="article-summary-topic">オープンソースAIエージェント「OpenClaw 2.0」のリリース</p><ul class="article-summary-lines"><li>OpenClaw 2.0がリリースされ、セットアップの簡素化やUI刷新が行われた。</li><li>共有クラウドセッションにより、チームでのエージェント共同作業に対応した。</li><li>モデル非依存とセルフホスト型を維持しつつ、個人向けから共同プラットフォームへ拡張した。</li></ul></div>
+                        <div class="article-actions">
+                            <a class="btn btn-primary" href="https://www.infoq.com/jp/news/2026/12/openclaw-2-release/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" target="_blank" rel="noopener">記事を読む ↗</a>
+                            <button type="button" class="btn btn-ghost js-share" data-share-url="https://www.infoq.com/jp/news/2026/12/openclaw-2-release/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global" data-share-title="OpenClaw 2.0がリリース、セットアップを簡素化しエージェントの共同作業に対応">共有</button>
+                        </div>
+                    </div>
+                </div>
+            </article>
+            </div>
+        </section>
+        </section>
+
+        <section class="tab-panel" id="panel-events" role="tabpanel" data-panel="events" hidden>
+            <p class="panel-note">connpass・TECH PLAY の直近イベント。日付順にまとめて、開催が近いものから表示します。</p>
+            <div class="event-group">
+                <h2 class="event-day">12/28 (月)</h2>
+                <a class="event-row" href="https://techplay.jp/event/1004287" target="_blank" rel="noopener">
+                    <span class="event-time">16:30</span>
+                    <span class="event-body">
+                        <span class="event-title">【12/28無料ウェビナー】CCPM実践メーカー3社と磨いた、製品開発CCPM大全～標準CCPMの挫折を乗り越え製品開発成功に導く5つの処方～ ※2回とも同じ内容です。ご都合が良い方にご参加ください。</span>
+                        <span class="event-meta">TECH PLAY ・ オンライン</span>
+                    </span>
+                </a>
+            </div>
+            <div class="event-group">
+                <h2 class="event-day">1/1 (金)</h2>
+                <a class="event-row" href="https://openforce.connpass.com/event/417378/?utm_campaign=recent_events&amp;utm_source=feed&amp;utm_medium=atom" target="_blank" rel="noopener">
+                    <span class="event-time">17:30</span>
+                    <span class="event-body">
+                        <span class="event-title">オープンハードテラス オンライン #0x011D</span>
+                        <span class="event-meta">connpass ・ オンライン</span>
+                    </span>
+                </a>
+            </div>
+            <div class="event-group">
+                <h2 class="event-day">1/5 (火)</h2>
+                <a class="event-row" href="https://techplay.jp/event/1004289" target="_blank" rel="noopener">
+                    <span class="event-time">17:00</span>
+                    <span class="event-body">
+                        <span class="event-title">【1/5無料ウェビナー】CCPM実践メーカー3社と磨いた、製品開発CCPM大全～標準CCPMの挫折を乗り越え製品開発成功に導く5つの処方～ ※2回とも同じ内容です。ご都合が良い方にご参加ください。</span>
+                        <span class="event-meta">TECH PLAY ・ オンライン</span>
+                    </span>
+                </a>
+                <a class="event-row" href="https://rsgt-day0.connpass.com/event/417142/?utm_campaign=recent_events&amp;utm_source=feed&amp;utm_medium=atom" target="_blank" rel="noopener">
+                    <span class="event-time">19:00</span>
+                    <span class="event-body">
+                        <span class="event-title">RSGT2027 Day0 現地参加@蒲田</span>
+                        <span class="event-meta">connpass ・ 東京都大田区</span>
+                    </span>
+                </a>
+            </div>
+            <div class="event-group">
+                <h2 class="event-day">1/13 (水)</h2>
+                <a class="event-row" href="https://techplay.jp/event/1004263" target="_blank" rel="noopener">
+                    <span class="event-time">12:00</span>
+                    <span class="event-body">
+                        <span class="event-title">ローカルAIBOXライブデモ | 機密データの分析から資料作成まで、ローカルAIエージェントに任せる</span>
+                        <span class="event-meta">TECH PLAY ・ オンライン</span>
+                    </span>
+                </a>
+                <a class="event-row" href="https://techplay.jp/event/1004194" target="_blank" rel="noopener">
+                    <span class="event-time">19:00</span>
+                    <span class="event-body">
+                        <span class="event-title">AIエンジニアの仕事を実演｜Claude Codeで、受注しそうな会社を予測し、提案資料とアプリを作る</span>
+                        <span class="event-meta">TECH PLAY ・ オンライン</span>
+                    </span>
+                </a>
+            </div>
+            <div class="event-group">
+                <h2 class="event-day">1/15 (金)</h2>
+                <a class="event-row" href="https://techplay.jp/event/999416" target="_blank" rel="noopener">
+                    <span class="event-time">16:00</span>
+                    <span class="event-body">
+                        <span class="event-title">AI生成コード・レガシーコードを可視化！ ソースコード構造解析ツール 「Understand 」紹介WEBセミナー</span>
+                        <span class="event-meta">TECH PLAY ・ オンライン</span>
+                    </span>
+                </a>
+            </div>
+            <div class="event-group">
+                <h2 class="event-day">1/18 (月)</h2>
+                <a class="event-row" href="https://freee-tech-night.connpass.com/event/416912/?utm_campaign=recent_events&amp;utm_source=feed&amp;utm_medium=atom" target="_blank" rel="noopener">
+                    <span class="event-time">19:00</span>
+                    <span class="event-body">
+                        <span class="event-title">freee Tech Night「すごい、ローコスト、文字読み取り：OCRをLLM×SLMで一新！」</span>
+                        <span class="event-meta">connpass ・ 東京都品川区</span>
+                    </span>
+                </a>
+            </div>
+            <div class="event-group">
+                <h2 class="event-day">1/19 (火)</h2>
+                <a class="event-row" href="https://techplay.jp/event/1004315" target="_blank" rel="noopener">
+                    <span class="event-time">12:00</span>
+                    <span class="event-body">
+                        <span class="event-title">1/19 (火) 12:00- 取引先から「脱炭素対応」を求められたら？中小企業がまず整えるGX人材育成の第一歩</span>
+                        <span class="event-meta">TECH PLAY ・ オンライン</span>
+                    </span>
+                </a>
+            </div>
+            <div class="event-group">
+                <h2 class="event-day">1/20 (水)</h2>
+                <a class="event-row" href="https://techplay.jp/event/1004294" target="_blank" rel="noopener">
+                    <span class="event-time">11:00</span>
+                    <span class="event-body">
+                        <span class="event-title">ローカルLLMはクラウド型と何が違う？〜機密データを扱う企業のための、LLM使い分けガイド〜</span>
+                        <span class="event-meta">TECH PLAY ・ オンライン</span>
+                    </span>
+                </a>
+                <a class="event-row" href="https://techplay.jp/event/1004317" target="_blank" rel="noopener">
+                    <span class="event-time">15:00</span>
+                    <span class="event-body">
+                        <span class="event-title">【無料オンラインセミナー】 MS WordによるスピーディなWeb運用とは？ 簡単・リーズナブルなフルマネージドWeb運用のご紹介 Docx to HTMLとリーズナブルなWordPress運用とは？</span>
+                        <span class="event-meta">TECH PLAY ・ オンライン</span>
+                    </span>
+                </a>
+            </div>
+            <div class="event-group">
+                <h2 class="event-day">1/21 (木)</h2>
+                <a class="event-row" href="https://nishika.connpass.com/event/417043/?utm_campaign=recent_events&amp;utm_source=feed&amp;utm_medium=atom" target="_blank" rel="noopener">
+                    <span class="event-time">19:00</span>
+                    <span class="event-body">
+                        <span class="event-title">note ex-CTOに聞く！これからのエンジニアキャリアとライフミッション</span>
+                        <span class="event-meta">connpass ・ オンライン(Zoomウェビナー)</span>
+                    </span>
+                </a>
+                <a class="event-row" href="https://connpass.com/event/417191/?utm_campaign=recent_events&amp;utm_source=feed&amp;utm_medium=atom" target="_blank" rel="noopener">
+                    <span class="event-time">20:30</span>
+                    <span class="event-body">
+                        <span class="event-title">HOMENOC・NIGHT</span>
+                        <span class="event-meta">connpass ・ JANOG59公式懇親会の会場から徒歩5…</span>
+                    </span>
+                </a>
+            </div>
+            <div class="event-group">
+                <h2 class="event-day">1/22 (金)</h2>
+                <a class="event-row" href="https://techplay.jp/event/1004314" target="_blank" rel="noopener">
+                    <span class="event-time">15:00</span>
+                    <span class="event-body">
+                        <span class="event-title">【無料で学べる90分CCPMウェビナー】逆転の発想でリードタイム短縮！プロジェクトマネジメント手法「CCPM」基礎セミナー</span>
+                        <span class="event-meta">TECH PLAY ・ オンライン</span>
+                    </span>
+                </a>
+            </div>
+            <div class="event-group">
+                <h2 class="event-day">1/24 (日)</h2>
+                <a class="event-row" href="https://coderdojokagurazaka.connpass.com/event/417379/?utm_campaign=recent_events&amp;utm_source=feed&amp;utm_medium=atom" target="_blank" rel="noopener">
+                    <span class="event-time">9:15</span>
+                    <span class="event-body">
+                        <span class="event-title">CoderDojo神楽坂 第22回</span>
+                        <span class="event-meta">connpass ・ 東京都新宿区</span>
+                    </span>
+                </a>
+            </div>
+            <div class="event-group">
+                <h2 class="event-day">1/27 (水)</h2>
+                <a class="event-row" href="https://connpass.com/event/417056/?utm_campaign=recent_events&amp;utm_source=feed&amp;utm_medium=atom" target="_blank" rel="noopener">
+                    <span class="event-time">18:30</span>
+                    <span class="event-body">
+                        <span class="event-title">生成AI時代のゲームプログラミング教育どうする？</span>
+                        <span class="event-meta">connpass ・ 東京都中野区</span>
+                    </span>
+                </a>
+            </div>
+            <div class="event-group">
+                <h2 class="event-day">1/28 (木)</h2>
+                <a class="event-row" href="https://techplay.jp/event/1004269" target="_blank" rel="noopener">
+                    <span class="event-time">18:30</span>
+                    <span class="event-body">
+                        <span class="event-title">【リアルイベント・参加無料】マーケティングカンファレンス2027（新年会）〜ヤプリ×wevnal×identify 3社共催〜</span>
+                        <span class="event-meta">TECH PLAY ・ 住友不動産六本木グランドタワー 41階（…</span>
+                    </span>
+                </a>
+                <a class="event-row" href="https://yonayona.connpass.com/event/417342/?utm_campaign=recent_events&amp;utm_source=feed&amp;utm_medium=atom" target="_blank" rel="noopener">
+                    <span class="event-time">21:00</span>
+                    <span class="event-body">
+                        <span class="event-title">YonaYona Fabric &amp; Foundry Night</span>
+                        <span class="event-meta">connpass ・ オンライン</span>
+                    </span>
+                </a>
+            </div>
+            <div class="event-group">
+                <h2 class="event-day">2/20 (土)</h2>
+                <a class="event-row" href="https://copli-next.connpass.com/event/416937/?utm_campaign=recent_events&amp;utm_source=feed&amp;utm_medium=atom" target="_blank" rel="noopener">
+                    <span class="event-time">14:00</span>
+                    <span class="event-body">
+                        <span class="event-title">【三宮】防げ特殊詐欺！テックで生む新たな防犯ハッカソン</span>
+                        <span class="event-meta">connpass ・ 兵庫県神戸市</span>
+                    </span>
+                </a>
+            </div>
+            <div class="event-group">
+                <h2 class="event-day">3/20 (土)</h2>
+                <a class="event-row" href="https://connpass.com/event/417388/?utm_campaign=recent_events&amp;utm_source=feed&amp;utm_medium=atom" target="_blank" rel="noopener">
+                    <span class="event-time">10:00</span>
+                    <span class="event-body">
+                        <span class="event-title">Smartphone Case Design and MagSafe Workshop 2027</span>
+                        <span class="event-meta">connpass ・ Online (link shared …</span>
+                    </span>
+                </a>
+            </div>
+        </section>
+
+        <section class="tab-panel" id="panel-books" role="tabpanel" data-panel="books" hidden>
+            <p class="panel-note">O'Reilly Japan の近刊。</p>
+            <a class="book-row" href="http://www.oreilly.co.jp/books/9784814401888/?utm_source=feed&amp;utm_mediun=referral&amp;utm_content=new_book" target="_blank" rel="noopener">
+                <span class="book-title">AI時代のWebパフォーマンス・エンジニアリング</span>
+                <span class="book-meta">11/26 発売</span>
+            </a>
+            <a class="book-row" href="http://www.oreilly.co.jp/books/9784814401895/?utm_source=feed&amp;utm_mediun=referral&amp;utm_content=new_book" target="_blank" rel="noopener">
+                <span class="book-title">Kubernetesで動かす生成AI</span>
+                <span class="book-meta">12/10 発売</span>
+            </a>
+            <a class="book-row" href="http://www.oreilly.co.jp/books/9784814401932/?utm_source=feed&amp;utm_mediun=referral&amp;utm_content=new_book" target="_blank" rel="noopener">
+                <span class="book-title">LLM: The Hard Parts</span>
+                <span class="book-meta">12/23 発売</span>
+            </a>
+            <a class="book-row" href="http://www.oreilly.co.jp/books/9784814401956/?utm_source=feed&amp;utm_mediun=referral&amp;utm_content=new_book" target="_blank" rel="noopener">
+                <span class="book-title">テックリードとしてのレベルアップ</span>
+                <span class="book-meta">1/26 発売</span>
+            </a>
+            <a class="book-row" href="http://www.oreilly.co.jp/books/9784814401963/?utm_source=feed&amp;utm_mediun=referral&amp;utm_content=new_book" target="_blank" rel="noopener">
+                <span class="book-title">データサイエンスのための統計学入門 第3版</span>
+                <span class="book-meta">1/27 発売</span>
+            </a>
+        </section>
+    </main>
+
+    <footer class="app-footer" id="footer-mount"></footer>
+
+</div>
+    <div class="filter-sheet" id="filter-sheet" hidden></div>
+
+    <script src="../../../assets/js/app.js"></script>
+</body>
+</html>
