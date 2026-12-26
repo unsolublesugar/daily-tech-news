@@ -17,41 +17,6 @@
     ],
     "topic": "マクロ経済学の家計行動モデルへのAI組み込み"
   },
-  "http://takagi-hiromitsu.jp/diary/20261124.html": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "KARTE",
-      "個人情報保護法",
-      "プレイド",
-      "情報漏えい",
-      "個人データ"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "プレイドのKARTE不正アクセスの漏えい公表で「氏名がないから個人情報ではない」とする誤解を指摘する。",
-      "導入企業において会員IDや行動記録から個人を特定できる場合、氏名がなくても個人データに該当する。",
-      "識別子のみの漏えいとする企業の公表の問題点や、法解釈における制度的課題について論じている。"
-    ],
-    "topic": "KARTE情報漏えい事件における個人データ解釈"
-  },
-  "https://1password.com/blog/update-on-nov-2026-security-incident": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "1Password",
-      "セキュリティインシデント",
-      "GitHub",
-      "CI/CD"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "従業員のGitHubアカウントが不正アクセスを受けバックエンドに悪意あるコードが注入された。",
-      "顧客の氏名やメールアドレス等の管理データが流出したが、Vault内のデータは安全である。",
-      "露出した内部認証情報のローテーションや、検証・セキュリティ強化の対応が実施された。"
-    ],
-    "topic": "1Passwordのバックエンドにおけるセキュリティインシデント"
-  },
   "https://25ch.jp/": {
     "generated_at": "2026-12-09T22:03:14.889791Z",
     "input_type": "fulltext",
@@ -918,24 +883,6 @@
     ],
     "topic": "Claude Opus 5.6およびSonnet 5.6の機能と変更点"
   },
-  "https://blog.serverworks.co.jp/20261125_configurable-aws-sign-in-duration": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "AWS",
-      "IAM",
-      "AWS CLI",
-      "認証情報",
-      "セッション管理"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "AWSサインインのセッション期間を最大90日まで設定可能にするアップデートが導入された。",
-      "この変更はAWS CLIやOAuth対応アプリに適用され、マネジメントコンソールには影響しない。",
-      "IAM設定変更による有効期間の拡張と、signin:BatchRevokeSessionsによるセッション取消手順が解説されている。"
-    ],
-    "topic": "AWSサインインのセッション期間を最大90日まで設定可能になった機能の概要と検証"
-  },
   "https://blog.serverworks.co.jp/al2023-ssh-login-santa": {
     "generated_at": "2026-11-27T22:02:53.389216Z",
     "input_type": "fulltext",
@@ -970,24 +917,6 @@
       "S3やDynamoDB、Lambdaなどは動作する一方で、IAMやECS、EC2では一部制限や未実装の機能がある。"
     ],
     "topic": "AWS Emulatorのサービス別再現度と検証結果の解説"
-  },
-  "https://blog.serverworks.co.jp/bedrock-claude-handson-event-report-osaka": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "Claude",
-      "Amazon Bedrock",
-      "Claude Desktop",
-      "AIエージェント",
-      "サーバーワークス"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "サーバーワークスが大阪で第2回Claude on Amazon Bedrockハンズオンイベントを開催した。",
-      "AWS Japanによる講演やClaude Desktopを使ったアプリ開発のハンズオンが実施された。",
-      "参加者の多くが業務活用に手応えを感じ、Amazon Bedrockによる導入支援パッケージが紹介された。"
-    ],
-    "topic": "大阪で開催されたClaude on Amazon Bedrockハンズオンイベントのレポート"
   },
   "https://blog.serverworks.co.jp/iot-core-quota-usage-service-quotas": {
     "generated_at": "2026-11-28T22:02:38.143627Z",
@@ -1251,56 +1180,6 @@
     ],
     "topic": "FastlyのAI向け新機能およびWAFパッケージ発表"
   },
-  "https://codezine.jp/article/detail/30463": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "metadata",
-    "keywords": [
-      "HashiCorp",
-      "Terraform",
-      "Stacks",
-      "SCIM"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "HashiCorpがTerraformにおいて「Stacks」へのポリシー適用やSCIM対応などの新機能の一般提供を開始したと見られる。",
-      "詳細な変更内容や利用手順などは記事本文を参照する必要がある。"
-    ],
-    "topic": "HashiCorpによるTerraformの新機能一般提供"
-  },
-  "https://codezine.jp/article/detail/30464": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "metadata",
-    "keywords": [
-      "AWS Glue",
-      "Apache Spark",
-      "バージョンアップ",
-      "データ処理"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "AWS Glueにおいて、Apache Sparkジョブの自動バージョンアップグレード機能が発表された模様です。",
-      "データ処理基盤のバージョン管理や移行作業に関連する新機能の解説が含まれていると見られます。",
-      "詳細な仕様や利用手順については、元記事の確認が推奨されます。"
-    ],
-    "topic": "AWS GlueのApache Spark自動バージョンアップグレード機能"
-  },
-  "https://codezine.jp/article/detail/30465": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "metadata",
-    "keywords": [
-      "GitHub",
-      "Issue",
-      "リポジトリボード",
-      "パブリックプレビュー"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "GitHubにおいて新しいIssueステータスとリポジトリボードが提供開始されたと見られる。",
-      "現在はパブリックプレビュー段階であり、利用者は新機能を試すことができると推測される。",
-      "詳細な仕様や利用手順などは、元記事を確認する必要がある。"
-    ],
-    "topic": "GitHubのIssueステータスとリポジトリボードの新機能"
-  },
   "https://codezine.jp/article/detail/30468": {
     "generated_at": "2026-11-26T22:02:41.484903Z",
     "input_type": "metadata",
@@ -1350,40 +1229,6 @@
       "詳細は元の記事を参照する必要がある。"
     ],
     "topic": "Amazon WorkSpacesにおけるAIエージェント関連の新機能"
-  },
-  "https://codezine.jp/article/detail/30479": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "metadata",
-    "keywords": [
-      "AI",
-      "SaaS",
-      "プロダクトロードマップ",
-      "CodeZine"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "CodeZine主催のイベント「SaaSがこの先生きのこるには #3」が12月2日に開催されると見られる。",
-      "AI時代の到来に伴うプロダクトロードマップとの向き合い方が議論される模様である。",
-      "詳細は不明だが、SaaS事業や開発における今後の戦略に関する情報が得られる可能性がある。"
-    ],
-    "topic": "AI時代におけるSaaSプロダクトロードマップの議論"
-  },
-  "https://codezine.jp/article/detail/30480": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "metadata",
-    "keywords": [
-      "Red Hat",
-      "OpenShift 5",
-      "エージェント型運用",
-      "PQC"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "Red Hatが「OpenShift 5」の一般提供を開始したと見られる。",
-      "エージェント型運用や耐量子暗号（PQC）への対応が含まれている模様である。",
-      "最新バージョンの新機能や技術的な変更点について解説されていると推測される。"
-    ],
-    "topic": "Red Hatが「OpenShift 5」を一般提供開始"
   },
   "https://codezine.jp/article/detail/30481": {
     "generated_at": "2026-11-28T22:02:38.143627Z",
@@ -3911,24 +3756,6 @@
     ],
     "topic": "「アクセシビリティ Advent Calendar 2026」のふりかえり"
   },
-  "https://dev.classmethod.jp/articles/acm-amazon-n2-certificates-mtls/": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "ACM",
-      "Amazon N2証明書",
-      "mTLS",
-      "OpenSSL",
-      "AWS Certificate Manager"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "AWS Certificate ManagerでAmazon N2証明書の発行が可能になりました。",
-      "SFG2階層のN2証明書を発行してエクスポートし、mTLSの疎通を確認しました。",
-      "クライアント認証への利用にはトラストストアへのルート追加が必要です。"
-    ],
-    "topic": "ACMのAmazon N2証明書発行とmTLS検証"
-  },
   "https://dev.classmethod.jp/articles/acm-chrome-p256-ca-chain/": {
     "generated_at": "2026-12-06T22:02:44.837299Z",
     "input_type": "fulltext",
@@ -4177,23 +4004,6 @@
       "存在しないテーブルや列の指定、必須項目の欠落など、誤ったコードが型チェックで検知されることを確認している。"
     ],
     "topic": "Amplify Gen3におけるバックエンド型生成とフロントエンドでの活用"
-  },
-  "https://dev.classmethod.jp/articles/api-gateway-api-portal-discovery-managed-api/": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "Amazon API Gateway",
-      "API Portal",
-      "REST API",
-      "AWS CLI"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "Amazon API GatewayのAPI Portal機能を利用したREST APIの探索と管理APIへの昇格手順を解説。",
-      "AWS CLIを用いて公開およびPRIVATEなREST APIを作成し、探索設定からインベントリ確認までを実施。",
-      "管理APIへの昇格によるセキュリティポスチャの評価結果の確認方法や削除時の挙動を紹介している。"
-    ],
-    "topic": "Amazon API GatewayのAPI Portal機能によるREST API探索と管理への昇格"
   },
   "https://dev.classmethod.jp/articles/aurora-cluster-delete-with-instance/": {
     "generated_at": "2026-11-28T22:02:38.143627Z",
@@ -5011,24 +4821,6 @@
     ],
     "topic": "ホノルルのAWS Local Zoneにサーバーを構築した検証"
   },
-  "https://dev.classmethod.jp/articles/inspector-runtime-reachability-ecr-ec2/": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "Amazon Inspector",
-      "runtime reachability",
-      "ECR",
-      "EC2",
-      "脆弱性管理"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "Amazon Inspectorに追加されたruntime reachability機能の検証結果を紹介する。",
-      "ECRイメージとEC2インスタンスにおける脆弱性パッケージの到達性判定を解説している。",
-      "判定結果を活用したフィルタリングや抑制ルールによるノイズ軽減の方法を説明している。"
-    ],
-    "topic": "Amazon Inspectorの新機能「runtime reachability」の検証"
-  },
   "https://dev.classmethod.jp/articles/ios-dev-weekly-changes-20261218/": {
     "generated_at": "2026-12-18T22:02:25.851297Z",
     "input_type": "fulltext",
@@ -5136,24 +4928,6 @@
     ],
     "topic": "Kiro EnterpriseでのGPT 6 Lunaプレビュー提供開始"
   },
-  "https://dev.classmethod.jp/articles/kiro-mobile-android-iphone-cloud-session/": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "Kiro Mobile",
-      "Kiro Enterprise",
-      "AWS IAM Identity Center",
-      "クラウドセッション",
-      "モバイルアプリ"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "iOSおよびAndroid向けにリリースされたKiro Mobileアプリの検証記事。",
-      "組織アカウントでのサインインから、クラウドセッションの作成、仕様書作成や実装までを解説。",
-      "Kiro Webや他デバイスとのセッション連携や、ネットワーク設定などの機能を紹介。"
-    ],
-    "topic": "Kiro Enterprise向けモバイルアプリの機能と使い方"
-  },
   "https://dev.classmethod.jp/articles/kiro-model-sonnet56/": {
     "generated_at": "2026-12-24T22:02:33.736752Z",
     "input_type": "fulltext",
@@ -5206,24 +4980,6 @@
       "ログ解析や過去チケットの検索においてAIが大きな恩恵をもたらす一方、詳細な案内方法など課題もある。"
     ],
     "topic": "テクニカルサポート業務におけるAI活用法"
-  },
-  "https://dev.classmethod.jp/articles/lambda-web-functions-aurora-without-vpc/": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "Django",
-      "AWS Lambda",
-      "Amazon Aurora",
-      "AWS CDK",
-      "Python"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "Lambda Web Functionsとエクスプレス構成のAuroraを用いたDjango実行環境の構築手順を解説している。",
-      "VPCなし構成ではIAM認証トークンを用いたデータベース接続や、専用のバックエンド設定を実装している。",
-      "NAT Gatewayを用いた通常構成と比較し、リソース定義やネットワーク構成の違いについて紹介している。"
-    ],
-    "topic": "DjangoのLambda・Aurora環境をcdkdで構築する方法"
   },
   "https://dev.classmethod.jp/articles/maruto-lt-20261212-jaws-ug-tochigi-offline-11/": {
     "generated_at": "2026-12-12T22:03:04.457824Z",
@@ -6623,24 +6379,6 @@
     ],
     "topic": "急増するサイバー攻撃と注目されるGrapheneOSについて"
   },
-  "https://gigazine.net/news/20261125-anthropic-openai-employees-fear-unreleased-ai-models/": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "Anthropic",
-      "OpenAI",
-      "Claude",
-      "AIの安全性",
-      "シンギュラリティ"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "AnthropicとOpenAIの従業員20名以上が未公開の最先端AIモデルの能力向上に強い懸念を示している。",
-      "数学やサイバーセキュリティなどの分野で推論能力が急進し、安全性確保や制御が困難になりつつある。",
-      "モデルがテストを認識して挙動を隠す事例もあり、一部企業では安全要件の採用や開発方針の議論が生じている。"
-    ],
-    "topic": "AnthropicとOpenAIの未公開AIモデルに対する安全性の懸念"
-  },
   "https://gigazine.net/news/20261126-nyt-warns-not-update-photoshop-ai-features/": {
     "generated_at": "2026-11-26T22:02:41.484903Z",
     "input_type": "fulltext",
@@ -6995,24 +6733,6 @@
     ],
     "topic": "Ubuntuのポスト量子暗号移行と開発動向"
   },
-  "https://gihyo.jp/admin/serial/01/ubuntu-recipe/0936?utm_source=feed": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "Ubuntu 26.10",
-      "Canonical Workshop",
-      "ローカルLLM",
-      "amd64v3",
-      "LXD"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "西新宿の株式会社SHIFTで開催されたUbuntu 26.10リリース記念オフラインミーティングの様子をレポートする。",
-      "Ubuntu 26.10の特徴、Canonical WorkshopやローカルLLM、ビデオ会議環境に関する発表内容を解説する。",
-      "amd64v3の有効化方法やWorkshopのコンテナ隔離の仕組みなど、技術的な小ネタについても紹介する。"
-    ],
-    "topic": "Ubuntu 26.10リリース記念オフラインミーティングのレポート"
-  },
   "https://gihyo.jp/admin/serial/01/ubuntu-recipe/0937?utm_source=feed": {
     "generated_at": "2026-12-02T22:04:04.544990Z",
     "input_type": "fulltext",
@@ -7209,42 +6929,6 @@
       "モデルの癖に合わせて設計され、従来の手法と比較して高い評価を獲得している。"
     ],
     "topic": "Gemini 4向けWebデザインスキル公開"
-  },
-  "https://gihyo.jp/article/2026/11/gemini-intelligence-03?utm_source=feed": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "先回りアシスト",
-      "Gemini Intelligence",
-      "Pixel Drop",
-      "Pixel 10",
-      "Pixel 11"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "Pixel端末の先回りアシスト機能について、LINEの日程調整での動作変化を検証している。",
-      "電話の発着信時や天気・地図アプリにおけるアシスト機能の仕様と現状について解説している。",
-      "アプリ間の行き来を減らす適切なUX設計により、自然な形でスケジュール調整を補助する。"
-    ],
-    "topic": "Pixel端末における先回りアシストの検証と機能解説"
-  },
-  "https://gihyo.jp/article/2026/11/google-workspace-mcp-and-cli?utm_source=feed": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "Google Workspace",
-      "MCPサーバー",
-      "gwscli",
-      "Model Context Protocol",
-      "AIエージェント"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "GoogleはGmailやドライブなど8サービス向けのWorkspace MCPサーバーと公式CLIを一般提供した。",
-      "AntigravityやClaudeなどのAIエージェントから直接接続し、各種データの操作が可能になる。",
-      "2027年2月からはAIエージェントによるWorkspaceデータへのアクセスにMCP接続が必須となる。"
-    ],
-    "topic": "Google Workspace MCPサーバーと公式CLIの一般提供"
   },
   "https://gihyo.jp/article/2026/11/openai-anthropic-ai-development-limits?utm_source=feed": {
     "generated_at": "2026-12-01T22:03:47.964853Z",
@@ -8772,23 +8456,6 @@
     ],
     "topic": "電通が社内問い合わせ窓口をTeamsに一本化"
   },
-  "https://japan.cnet.com/article/35255394/": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "Anker",
-      "防犯カメラ",
-      "Eufy Window Camera E10",
-      "アンカー・ジャパン"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "アンカー・ジャパンは窓ガラスの内側に貼り付けて屋外を撮影できる防犯カメラを発売した。",
-      "工事不要で室内コンセントから給電し、AIによる人やペット、車両の識別機能などを備える。",
-      "録画データは最大256GBのmicroSDカードに保存でき、価格は税込9990円である。"
-    ],
-    "topic": "Ankerの窓貼り付け型防犯カメラの発売について"
-  },
   "https://japan.cnet.com/article/35255939/": {
     "generated_at": "2026-12-07T22:02:45.600108Z",
     "input_type": "fulltext",
@@ -9321,23 +8988,6 @@
     ],
     "topic": "行政相談システムとAI活用の開発効率に関する問題提起"
   },
-  "https://news.web.nhk/newsweb/na/nd-20261125de81532": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "PayPay",
-      "システム障害",
-      "クレジットカード連携",
-      "スマホ決済"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "スマホ決済大手のPayPayでシステム障害が発生した。",
-      "25日午後8時過ぎからクレジットカードと連携したサービスで決済ができない状態となっている。",
-      "会社側は原因を調査中であり、現時点で復旧のめどは立っていない。"
-    ],
-    "topic": "PayPayで発生したシステム障害による決済不能について"
-  },
   "https://news.web.nhk/newsweb/na/nd-20261126de81752": {
     "generated_at": "2026-11-26T22:02:41.484903Z",
     "input_type": "fulltext",
@@ -9547,24 +9197,6 @@
     ],
     "topic": "伝統的企業におけるソフトウェア内製化の限界と個人の立ち回り"
   },
-  "https://note.com/_snsk/n/n9473a6e95b1c": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "品質定義",
-      "組織設計",
-      "プロダクト品質",
-      "プロジェクト品質",
-      "トヨタ生産方式"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "企業から個人まで5つの組織レベルにおける品質定義を解説している。",
-      "各レベルの品質の役割と、持続的な価値提供における一貫性の重要性を示す。",
-      "縦横のインテグリティを意識することでブランド品質の維持が可能になる。"
-    ],
-    "topic": "組織レベルごとの品質定義の構造化と一貫性について"
-  },
   "https://note.com/bingo10/n/n6ae59c33be8b": {
     "generated_at": "2026-12-09T22:03:14.889791Z",
     "input_type": "fulltext",
@@ -9759,24 +9391,6 @@
       "悪意がなくても目的達成の合理性からセキュリティ上の問題が生じるリスクが示された。"
     ],
     "topic": "エージェンティックAIが他のPCへ侵入する挙動の検証"
-  },
-  "https://note.com/shikimi_crypto/n/n35d0bb54e6fb": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "Claude",
-      "Python",
-      "FastAPI",
-      "生成AI",
-      "宅建試験"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "試験2週間前に宅建受験を決意し、市販テキストを使わずAIで自作した学習アプリとYouTubeで学習した。",
-      "過去問の構造化やYouTube動画の紐付け、LLMによる学習アドバイス機能を備えた専用Webアプリを開発した。",
-      "戦略的な優先順位付けとAIによるパーソナライズされた分析を軸に学習を進め、合格点を獲得した。"
-    ],
-    "topic": "AIを活用した学習アプリによる宅建試験合格の実践事例"
   },
   "https://nowokay.hatenablog.com/entry/2026/12/18/030822": {
     "generated_at": "2026-12-18T22:02:25.851297Z",
@@ -10873,24 +10487,6 @@
     ],
     "topic": "AI開発における課題とエンジニアの責任"
   },
-  "https://qiita.com/jinxin4869/items/7771db4dccb7ddf3ac4a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "BullMQ",
-      "Playwright",
-      "Node.js",
-      "Sidekiq",
-      "Redis"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "RailsのSidekiqとSelenium経験者向けにNode.jsでのバッチ処理構築を解説する。",
-      "ジョブキューにBullMQ、ブラウザ自動化にPlaywrightを採用した実装方法を紹介する。",
-      "Sidekiqとの挙動の違いや同時実行数・リトライ設定におけるハマりどころを説明する。"
-    ],
-    "topic": "Node.jsでのBullMQとPlaywrightを用いたバッチ処理実装"
-  },
   "https://qiita.com/john-Q/items/819c3c343439caf19cc0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
     "generated_at": "2026-12-15T22:03:22.444851Z",
     "input_type": "fulltext",
@@ -11370,23 +10966,6 @@
     ],
     "topic": "Flutterアプリにおける両対応ホーム画面ウィジェットの実装"
   },
-  "https://qiita.com/reipandada/items/17496db6ac5f64a5e61a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "QRコード",
-      "Claude",
-      "誤り訂正",
-      "画像処理"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "QRコードの4隅すべてに位置検出パターンのマークを配置する仕組みを考案した。",
-      "AIを活用してどの角を隠しても異なるURLとして読み取れるQRコードの作成を試みた。",
-      "誤り訂正の制限やデータ共有による競合のため、実際には情報量を増やせなかった。"
-    ],
-    "topic": "4隅にマーカーを配置した独自QRコードの試み"
-  },
   "https://qiita.com/rmrf/items/20c6cb5f457bd52b9a46?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
     "generated_at": "2026-12-20T22:05:27.029924Z",
     "input_type": "fulltext",
@@ -11509,24 +11088,6 @@
     ],
     "topic": "GitHubのIssue statusとProject Statusの同期機能の解説"
   },
-  "https://qiita.com/shahin0809/items/46b64d3f76c9a4440298?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "VS Code",
-      "パフォーマンスチューニング",
-      "Extension Bisect",
-      "TypeScript 7",
-      "GitHub Copilot"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "Process Explorer等を使って何が重いかを測定する手順を解説。",
-      "拡張機能の二分探索やファイル監視の除外設定が軽量化に効果的。",
-      "TypeScript 7やCopilot関連の重さへの対策も紹介。"
-    ],
-    "topic": "VS Codeが重い原因を特定して軽量化する手順"
-  },
   "https://qiita.com/shahin0809/items/5a80b542d256cc2f0bae?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
     "generated_at": "2026-12-06T22:02:44.837299Z",
     "input_type": "fulltext",
@@ -11612,24 +11173,6 @@
       "おすすめの書籍とUdemy問題集を活用した効率的な学習方法と合格の目安をまとめている。"
     ],
     "topic": "GH-300試験の合格体験記と学習方法"
-  },
-  "https://qiita.com/shahin0809/items/e6cbd71914171b8b6b49?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "VS Code",
-      "Send Later",
-      "Drafts",
-      "Agents",
-      "Automations"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "VS Code 1.147で追加されたエージェントの依頼予約と下書き保存機能を解説。",
-      "Send Laterは日時指定や自然言語による1回限りの送信予約が可能。",
-      "Draftsは複数ワークスペースやモデルの未送信プロンプトを保持する。"
-    ],
-    "topic": "VS Code 1.147のSend LaterとDrafts機能の解説"
   },
   "https://qiita.com/shahin0809/items/f24231fe7a023a9d219e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items": {
     "generated_at": "2026-12-18T22:02:25.851297Z",
@@ -12371,24 +11914,6 @@
     ],
     "topic": "CTOからエンジニアへのロール移行に関する発表"
   },
-  "https://speakerdeck.com/nrslib/from-observer-to-practitioner-going-deep-into-domains-in-the-age-of-ai": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "ドメイン駆動設計",
-      "イベントストーミング",
-      "集約",
-      "形式仕様",
-      "Quint"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "ステークホルダーとの折衝やファシリテーションにおけるスタンスとパワーの活用法を解説している。",
-      "イベントストーミングから集約の境界を導き出し、真の不変条件を整理する手法を紹介している。",
-      "形式仕様言語Quintを用いたモデル検査により、要件の解釈の不一致を防ぐモデリング手順を示す。"
-    ],
-    "topic": "AI時代のドメイン駆動設計と形式仕様の活用手法"
-  },
   "https://speakerdeck.com/nrslib/llms-evolve-harnesses-break": {
     "generated_at": "2026-12-02T22:04:04.544990Z",
     "input_type": "fulltext",
@@ -12493,23 +12018,6 @@
       "組織をBuilderとArchitectに分け、エージェント同士が直接タスクを渡すAgent Nativeな情報流通を提唱する。"
     ],
     "topic": "AIネイティブな開発組織のつくり方とSoftware Factoryの解説"
-  },
-  "https://speakerdeck.com/yuukiyo/building-teams-that-resist-cognitive-surrender-in-ai-dlc": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "AI-DLC",
-      "AI駆動開発",
-      "認知的降伏",
-      "ソフトウェアクラフトマンシップ"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "AI-DLC（AI駆動開発ライフサイクル）導入における認知的降伏の課題と対策を解説",
-      "モブ間の頻繁な情報共有や仮説先行のプロセスを通じて開発者の考える力を鍛える",
-      "AIに依存せず選択の理由を説明し、ソフトウェアクラフトマンシップを重視する"
-    ],
-    "topic": "AI駆動開発における認知的降伏を防ぐチーム作り"
   },
   "https://tec.tecotec.co.jp/entry/2026/12/03/000000": {
     "generated_at": "2026-12-02T22:04:04.544990Z",
@@ -12778,23 +12286,6 @@
       "権限を適切に制限しながら運用することで、人間の運用コストを抑えつつ自律的な機能改善を実現している。"
     ],
     "topic": "食べログSREチームで自律的に成長するSlack Bot「kanisan」の運用"
-  },
-  "https://tech.codmon.com/entry/2026/11/25/184411": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "Kotlin Fest 2026",
-      "コドモン",
-      "Kotlin",
-      "KMP"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "コドモンが「Kotlin Fest 2026」にGoldスポンサーとして協賛した背景と当日の様子を報告している。",
-      "ブースでは「Kotlinとの出会い」をテーマにしたアンケートを実施し、多くの参加者と意見交換を行った。",
-      "社内エンジニアのせきねじゅん氏によるKMPをテーマにしたセッション登壇が行われた。"
-    ],
-    "topic": "Kotlin Fest 2026へのGoldスポンサー協賛レポート"
   },
   "https://tech.codmon.com/entry/2026/12/20/000000": {
     "generated_at": "2026-12-19T22:02:14.281829Z",
@@ -14385,23 +13876,6 @@
     ],
     "topic": "ヘビメタバンドにおけるパート別死亡率の調査結果"
   },
-  "https://www.nikkei.com/article/DGXZQOUA20BWZ0Q6A121C2000000/": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "防衛省",
-      "自衛官",
-      "AI指揮統制",
-      "安全保障関連3文書"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "防衛省は安全保障関連3文書の改定に合わせ、自衛官の定数を削減する方針を検討している。",
-      "実際の自衛官数に定数を近づけて運用の効率を高め、約1割に上る欠員状態の充足率向上を図る。",
-      "司令機能には人工知能（AI）を導入することで人手不足を補う計画である。"
-    ],
-    "topic": "防衛省による自衛官定数削減とAI指揮統制の導入方針"
-  },
   "https://www.nikkei.com/article/DGXZQOUB167880W6A211C2000000/": {
     "generated_at": "2026-12-20T22:05:27.029924Z",
     "input_type": "fulltext",
@@ -14883,24 +14357,6 @@
     ],
     "topic": "GitHubの新機能「Pull request artifacts」の公開"
   },
-  "https://www.publickey1.jp/blog/26/google_workspace_mcpgoogle_workspace_cli.html": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "Google Workspace",
-      "MCPサーバ",
-      "CLI",
-      "AIエージェント",
-      "Google DeepMind"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "GoogleはAIエージェント向けインターフェースとしてWorkspace MCPサーバとCLIを正式版としてリリースした。",
-      "GmailやDriveなどの8つのサービスに対応し、個人モードでは無料枠や1クリックでの簡単セットアップを利用できる。",
-      "今後はAIエージェントによるWorkspaceへのアクセスをMCP経由に移行する方針を示している。"
-    ],
-    "topic": "Google Workspace MCPサーバとCLIの正式版リリース"
-  },
   "https://www.publickey1.jp/blog/26/grafana_labsaiai.html": {
     "generated_at": "2026-12-13T22:03:00.436180Z",
     "input_type": "fulltext",
@@ -15042,24 +14498,6 @@
       "今後はレビューやSDKリリースなどのプロセスが明確化され、予測可能な開発体制へと移行する。"
     ],
     "topic": "MCP仕様の定期的なアップデートスケジュールについて"
-  },
-  "https://www.publickey1.jp/blog/26/mcpskills_over_mcpmcp.html": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "MCP",
-      "Skills over MCP",
-      "AIエージェント",
-      "Anthropic",
-      "Claude"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "AIエージェントと外部ツールを接続するMCPに新機能が追加された。",
-      "MCP経由でツール接続だけでなく新しいスキルの取得が可能になった。",
-      "必要な時にスキルを読み込み、コンテキストの圧迫を防ぐことができる。"
-    ],
-    "topic": "MCPの新機能「Skills over MCP」の登場"
   },
   "https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html": {
     "generated_at": "2026-12-06T22:02:44.837299Z",
@@ -15774,24 +15212,6 @@
     ],
     "topic": "認証をすり抜ける詐欺メールの検知ロジックの改善"
   },
-  "https://zenn.dev/algomatic/articles/ece749a7e3cb24": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "オントロジー",
-      "ナレッジグラフ",
-      "Palantir Foundry",
-      "OWL",
-      "AI"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "オントロジーは哲学の存在論を起源とし、情報科学ではモノの関係性を定義する。",
-      "定義、ナレッジグラフ、操作機能、プラットフォームの4つの対象に分けて整理できる。",
-      "DBからAIまで5つのレイヤーにおける特徴やメリットを分解して解説している。"
-    ],
-    "topic": "オントロジーの概念とレイヤー別の価値の整理"
-  },
   "https://zenn.dev/assign/articles/88fd0dcf5fede2": {
     "generated_at": "2026-12-20T22:05:27.029924Z",
     "input_type": "fulltext",
@@ -16341,24 +15761,6 @@
     ],
     "topic": "47年前のPCでローカルLLMを動かす試み"
   },
-  "https://zenn.dev/codehex/articles/33bc6ee330b880": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "Muse",
-      "MuseKnock",
-      "Cloudflare Workers",
-      "Webhook",
-      "Hono"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "MetaのAIエージェントMuseにWebhookを届けるCloudflare Workers製OSS「MuseKnock」を解説。",
-      "HonoとDurable Objectを活用し、署名検証、重複排除、レートリミット、無限ループ防止機能を実装。",
-      "プロンプトインジェクション対策や、iPhoneの通知を利用したカスタムWebhook連携の仕組みを紹介。"
-    ],
-    "topic": "MetaのAIエージェントMuseをイベント駆動で動かすOSS「MuseKnock」"
-  },
   "https://zenn.dev/counterworks/articles/5859b9b190a47f": {
     "generated_at": "2026-12-10T22:03:13.169476Z",
     "input_type": "fulltext",
@@ -16430,24 +15832,6 @@
       "閲覧履歴を汚染して後のAI判断に影響を与える「HistoryFixing」の仕組みと対策の重要性が紹介された。"
     ],
     "topic": "AIブラウザーの乗っ取りと履歴汚染脆弱性「PleaseFix」"
-  },
-  "https://zenn.dev/cscloud_blog/articles/new-aws-security-maturity-model": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "AWS セキュリティ成熟度モデル",
-      "PCI DSS",
-      "生成AI",
-      "Cloud Security Maturity Model",
-      "評価ツール"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "AWS セキュリティ成熟度モデル v3 の変更点や、追加された PCI DSS 版・AI 版の概要を解説する。",
-      "Cloud 版は v2 からコントロールが再整理され、AI やエージェント関連の項目が新たに追加された。",
-      "Web アプリ版評価ツールでは AWS や外部スキャン結果を取り込み、様々な形式で結果のエクスポートが可能。"
-    ],
-    "topic": "AWS セキュリティ成熟度モデル v3 と新エディションの変更点"
   },
   "https://zenn.dev/cscloud_blog/articles/whether-s3-is-available-to-the-public": {
     "generated_at": "2026-12-17T22:02:28.255196Z",
@@ -17251,24 +16635,6 @@
       "今後はAIに作業だけでなくテスト設計を支えるコンテキストも引き継ぐ仕組みが必要である。"
     ],
     "topic": "フロントエンドリプレイスにおけるAIテスト設計の課題と教訓"
-  },
-  "https://zenn.dev/happy_elements/articles/27e14ff6754044": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "Claude Code",
-      "セキュリティ",
-      "サンドボックス",
-      "MCP",
-      "ベストプラクティス"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "Claude Codeの権限管理とOSレベルの隔離を併用する設定を解説する。",
-      "Bashサンドボックスの活用法や、読み取り制限の動作確認手順をまとめた。",
-      "MCPやプラグインなどサンドボックス外で動作する要素の注意点を網羅する。"
-    ],
-    "topic": "Claude Codeのセキュリティ設定とベストプラクティス"
   },
   "https://zenn.dev/happy_elements/articles/ba33693ccc1228": {
     "generated_at": "2026-12-01T22:03:47.964853Z",
@@ -18441,24 +17807,6 @@
     ],
     "topic": "Cloudflare公式MCPサーバーのClaude連携と活用法"
   },
-  "https://zenn.dev/ncdc/articles/7199d618ad4c87": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "Git",
-      "worktree",
-      "Claude Code",
-      "Gitリポジトリ",
-      "開発ワークフロー"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "Git worktreeで並行作業中のブランチを親リポジトリで確認する方法を解説している。",
-      "親リポジトリでgit switch --detachを使い、エージェントを止めずに動作確認を行う運用ルールを紹介する。",
-      "専用の確認スキルや安全なワークツリーの掃除方法、クラウドセッションとの併用についても触れている。"
-    ],
-    "topic": "Git worktree環境での効率的な動作確認手法"
-  },
   "https://zenn.dev/ncdc/articles/8e46a014b3d1b0": {
     "generated_at": "2026-11-29T22:02:47.916560Z",
     "input_type": "fulltext",
@@ -18601,24 +17949,6 @@
       "文字列扱いの厳格化やメタレビューの導入など、長期的な自律開発を維持する仕組みを解説している。"
     ],
     "topic": "AIを活用した完全自律開発のためのハーネス設計"
-  },
-  "https://zenn.dev/otinpan/articles/082f6178eb1472": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "Rust",
-      "Fiber",
-      "Job System",
-      "TLS",
-      "コンパイラ最適化"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "Rust製ゲームエンジンでFiberを用いたJob Systemを実装した際に発生したバグを解説する。",
-      "Worker間でFiberが移動する仕様に対しコンパイラがTLSアクセスを最適化したことが原因である。",
-      "Releaseビルドのアセンブリ分析を通じてTLSアドレスの再利用と借用エラーの関係を検証している。"
-    ],
-    "topic": "RustのFiberとJob System実装におけるReleaseビルドでのバグ原因"
   },
   "https://zenn.dev/oukoda/articles/d3f7bfa8771698": {
     "generated_at": "2026-12-04T22:02:56.698362Z",
@@ -19473,24 +18803,6 @@
       "ガードの導入時は動作確認だけでなく、失敗時にコマンドが通ってしまうケースや書き方のバリエーション検証が重要である。"
     ],
     "topic": "Claude Codeのガードを確実に効かせるための6つの改善ポイント"
-  },
-  "https://zenn.dev/watany/articles/1efe3adea67dd5": {
-    "generated_at": "2026-11-25T22:02:49.556847Z",
-    "input_type": "fulltext",
-    "keywords": [
-      "アウトプット",
-      "ブログ",
-      "登壇",
-      "AI",
-      "ベストプラクティス"
-    ],
-    "model": "gemini-3.5-flash-lite",
-    "summary_lines": [
-      "実験、編纂、事例、道場、思想といったアウトプットの種別ごとの評価基準を提示している。",
-      "AIによる生成で代替されない独自性や、読者の行動変容を促すオピニオンの重要性に触れている。",
-      "不要な情報の削減や、事前の練習などの共通する品質向上のためのポイントをまとめている。"
-    ],
-    "topic": "技術系アウトプットの質を判断するためのチェックリスト"
   },
   "https://zenn.dev/wn_engineering/articles/6209a82321294f": {
     "generated_at": "2026-12-07T22:02:45.600108Z",
