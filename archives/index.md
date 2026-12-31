@@ -4,6 +4,10 @@
 
 Web版はこちら： https://unsolublesugar.github.io/daily-tech-news/archives/index.html
 
+## 2027年1月
+
+- [01/01](2027/01/2027-01-01.md) | [Web版](2027/01/2027-01-01.html) — 神の存在証明に学ぶLeanの活用と限界について
+
 ## 2026年12月
 
 - [12/31](2026/12/2026-12-31.md) | [Web版](2026/12/2026-12-31.html) — 私の AGENTS.md を紹介します
