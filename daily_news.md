@@ -1,4 +1,4 @@
-# 今日のテックニュース (2027-01-01)
+# 今日のテックニュース (2027-01-02)
 
 📚 [過去のニュースを見る](archives/index.md) | 🌐 [Web版を見る](https://unsolublesugar.github.io/daily-tech-news/) | 📡 [RSSフィードを購読](https://unsolublesugar.github.io/daily-tech-news/rss.xml)
 
@@ -14,61 +14,61 @@ https://unsolublesugar.github.io/daily-tech-news/
 ---
 ## Tech Blog Weekly
 
+- [【Backstage】 ちょこっと backstageがNew frontend systemに対応しました。 | APC 技術ブログ](https://techblog.ap-com.co.jp/entry/2027/01/01/065000)
 - [新年のご挨拶 2027年 | historia Inc – 株式会社ヒストリア](https://historia.co.jp/archives/77627/)
 - [2026年のはてなスタッフのアウトプットまとめ | Hatena Developer Blog](https://developer.hatenastaff.com/entry/2026/12/31/235500)
 - [2026、AIエージェントに関する話。 | NCDC テックブログのフィード](https://zenn.dev/ncdc/articles/07dd2eed07538a)
 - [2026年の脆弱性と情報漏洩をおおざっぱに振り返る | ヘッドウォータースのフィード](https://zenn.dev/headwaters/articles/zenn-2026-security-review)
-- [Copilot code reviewの課金先が12月30日から組織に変わった、休み明けに確認する設定と予算 | ヘッドウォータースのフィード](https://zenn.dev/headwaters/articles/copilot-code-review-billing-organization)
 
 
 ---
 ## Zenn
 
-- [AIエージェントの記憶基盤の設計と実装｜Agent Architecture（2/4）](https://zenn.dev/y8dectir/articles/c14aa08333c8fe)
-- [自己改善型AIエージェントの設計思想と全体像｜Agent Architecture（1/4）](https://zenn.dev/y8dectir/articles/61e0756987b143)
-- [詳解 筑波大学学園祭を支えた生配信インフラの全貌](https://zenn.dev/sohosai/articles/9701b483ebd0e0)
-- [IT備品の交換・貸与を「iPadで受け取るだけ」にした話（Slackワークフロー × Notion × AWS Lambda）](https://zenn.dev/walnut_963/articles/16ddb36e146045)
-- [2026年、オンプレミスLLMは実務で使えるまでに進化した](https://zenn.dev/neoai/articles/2832d92c146f4b)
+- [2027 年は Applied AI と Anything Factory の元年になる](https://zenn.dev/riita10069/articles/applied-ai-anything-factory-2027)
+- [コードベースが唯一の正なら関数型ドメインモデリングを採用したい](https://zenn.dev/polyco/articles/cd1c9f6991aa7d)
+- [今年の生成AIのテーマは「局所と大域」である](https://zenn.dev/tesla/articles/574a35a0f75b0e)
+- [開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境](https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace)
+- [2027年のエンジニアの生き残り戦略を考えてみた](https://zenn.dev/polysoft/articles/9ac1c3b647c6c3)
 
 
 ---
 ## Qiita
 
 - [「AIくささ」の指摘まとめ 2026年版](https://qiita.com/piijey/items/5e60a15028b305d2f285?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)
-- [私の AGENTS.md を紹介します](https://qiita.com/magicant/items/bff8b34fe1d9093b020e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)
 - [Claude Codeがあるのに、Dotsも使うの？ みのるん式の使い分け術](https://qiita.com/minorun365/items/e32f889f2303914ec0b0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)
 - [「Qiitaに100本記事を書いたら人生変わる」と言われたので、実際に100本書いてみた](https://qiita.com/keikeigo/items/44b0b6df66ac2529dc01?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)
-- [【年末総括】AIエージェント創成期をふりかえろう！ 2023〜2026年のハイライトまとめ](https://qiita.com/minorun365/items/3086a0256dd118caade6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)
+- [本選考に落ち、アプリすら作れなかった大学生が、Qiitaを100本書いて初めての業務委託に挑戦した1年](https://qiita.com/keikeigo/items/2388f0c169ff16cb84da?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)
+- [ClaudeCodeの(ﾟДﾟ)ﾊｧ?ってなる質問を改善する。](https://qiita.com/masachaco/items/0f3a59575ad44f2b7f2c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items)
 
 
 ---
 ## はてなブックマーク - IT（人気）
 
-- [GPT-6.3 Astraが賢すぎて将棋AI界が壊れそう | やねうら王 公式サイトやねうら王 公式サイト](https://yaneuraou.yaneu.com/2026/12/31/astra-6-3-is-breaking-shogi-ai/)
-- [はてなスターランキング2026 - ゆとりずむ](https://www.yutorism.jp/entry/HatenaStarRanking2026)
-- [2027年からエンジニアは不要になるので、ビジネスサイドに移動する方法を解説する｜手羽先](https://note.com/teba_eleven/n/n33d4e23ac125)
-- [Claude Codeを取り上げられたので、M365 CopilotとChrome拡張で無理やり代替した執念のクソアプリ開発記 - Qiita](https://qiita.com/_nambu_/items/eeb2adb746e14eff8271)
-- [もっとも効果的な、AI臭のする文章の脱臭スキル](https://gist.github.com/sevenc-nanashi/91ae13582b261e5105a9b635f27af107)
+- [Claude Codeと組み合わせるおすすめツール6選 | Docker](https://www.docker.com/ja-jp/blog/best-tools-claude-code/)
+- [2027年、新言語Bloodで変わるAI駆動開発](https://zenn.dev/karamage/articles/49662933e2b0ae)
+- [ALB・NLBの設計ガイド〜基本設計・詳細設計で決めることと各方式の違いを図解で整理する〜 | DevelopersIO](https://dev.classmethod.jp/articles/202612-mitsuguchi-alb-nlb-architect-guide/)
+- [「C#がWindowsアプリ開発を衰退させた」Microsoft元幹部がWin32への回帰を提言 | ソフトアンテナ](https://softantenna.com/blog/microsoft-exec-win32-csharp-windows-apps/)
+- [ESP32-S3を小型サーバーにするOSを個人が開発 - FabScene（ファブシーン）](https://fabscene.com/new/news/espix-esp32-s3-unix-like-os-ssh-server/)
 
 
 ---
 ## はてなブックマーク - IT（新着）
 
-- [LINEヤフー、地方自治体のAI活用へ社員30人出向 デジタル格差縮小へ - 日本経済新聞](https://www.nikkei.com/article/DGXZQOUC158H20V11C26A2000000/)
-- [Claudeやめた - まいの雑記帳](https://mq1.dev/entry/P3T88MOdMBMY)
-- [公式ページが3週間止まり、検索が約10倍。ポケふた個人サイトの1年と、復旧後の赤字 - ポケふた巡りと pokefuta.com 開発記](https://mookie.hatenablog.com/entry/2026/12/31/225357)
-- [神の存在証明に学ぶLeanの活用と限界について](https://zenn.dev/uzuraming/articles/22b705a5d94195)
-- [ChatGPT vs. Google検索──どっちで調べるのが学習効果が高い？ 8日間の実験で検証した研究](https://www.itmedia.co.jp/news/article/2606/15/1260615028/)
+- [宇宙際タイヒミューラー理論の形式化とAIの性能の限界への挑戦 - 新一の「心の一票」：楽天ブログ](https://plaza.rakuten.co.jp/shinichi0329/diary/202701010001/)
+- [目次 — AI駆動型セキュア設計・開発](https://sorane.dev/books/security/ja/toc)
+- [人に見せるREADMEをもっとリッチにしよう](https://zenn.dev/9me/articles/a56f10b524878f)
+- [無限ジャズコンボ：二度と同じ演奏をしないチャージフリーのジャズバンド | テクノエッジ TechnoEdge](https://www.techno-edge.net/article/2027/01/01/6201.html)
+- [無料で今すぐ快適化しよう Windows 11を使いやすくする定番アプリ特集！ (1/3)](https://ascii.jp/elem/000/004/465/4465285/)
 
 
 ---
 ## DevelopersIO
 
-- [PynamoDBのpytestをAWS Emulatorで流してmoto・ExtendDB・本物のDynamoDBと比べてみた](https://dev.classmethod.jp/articles/aws-emulator-pynamodb-pytest/)
-- [PDF の表を NDLOCR-Lite できれいに取り出せるか試してみた](https://dev.classmethod.jp/articles/ndlocr-lite-pdf-table/)
-- [スクフェス札幌2026 スポンサーセッションに登壇しました](https://dev.classmethod.jp/articles/scrumfestsapporo-2026-sakag/)
-- [Claude Code のクラウド環境から Azure DevOps のリポジトリを使えるようにする](https://dev.classmethod.jp/articles/claude-code-cloud-azure-devops/)
-- [スマホのClaudeでレシートを撮って家計簿に登録したいので、自宅k3sのMCPサーバーをOAuthに対応させた](https://dev.classmethod.jp/articles/k3s-remote-mcp-server-oauth-openiddict/)
+- [[Grafana] Ductus で、1000 台分の DynamoDB の時系列を表示して、応答時間と RCU を実測してみました](https://dev.classmethod.jp/articles/grafana-ductus-dynamodb-1000-devices-response-time-rcu/)
+- [AI時代に、なぜ登壇するのか。1年で18回登壇して感じたこと](https://dev.classmethod.jp/articles/hasuto-why-i-give-talks-in-ai-era/)
+- [RIZINを見ながら動画生成AI「BACH」で72秒の短編アニメを作ってみた](https://dev.classmethod.jp/articles/bach-video-generation-ai-short-animation/)
+- [FastAPI 標準の OpenTelemetry サポートを使って CloudWatch にトレースを送ってみた](https://dev.classmethod.jp/articles/fastapi-opentelemetry-cloudwatch/)
+- [身に覚えのないS3の料金増加の原因はDatabricks Free Editionに残した1分ごとの更新だった話](https://dev.classmethod.jp/articles/databricks-free-edition-s3-cost-increase/)
 
 
 ---
@@ -94,11 +94,11 @@ https://unsolublesugar.github.io/daily-tech-news/
 ---
 ## CodeZine
 
+- [Amazon Aurora DSQLがセーブポイントをサポート、トランザクションの部分的な取り消しが可能に](https://codezine.jp/article/detail/30809)
+- [AWS アシスタント、IAMアクセス許可なしでも一般的なガイダンスを利用可能に](https://codezine.jp/article/detail/30787)
+- [東京都が「令和8年度都民のAIに関する意識調査」公表、AI利用経験は64.0％に上昇](https://codezine.jp/article/detail/30814)
 - [Docker、コーディングエージェント「Cline」をSandbox内で実行する方法を公開](https://codezine.jp/article/detail/30801)
 - [Amazon Connect Customer、休暇申請と休暇残数を管理するAPIを提供開始](https://codezine.jp/article/detail/30786)
-- [GitHub、シークレットスキャンでConfluent CloudのAPIシークレット検出に対応](https://codezine.jp/article/detail/30808)
-- [【2026年 年間ランキング】エンジニアが最も注目したニュースは？ ──CodeZine人気ニュースTOP20](https://codezine.jp/article/detail/30811)
-- [Alibaba Cloud、ブログで100万トークン入力とRAGのコスト比較と使い分けを解説](https://codezine.jp/article/detail/30799)
 
 
 ---
@@ -114,31 +114,31 @@ https://unsolublesugar.github.io/daily-tech-news/
 ---
 ## connpass - イベント
 
-- [ゆるよな Gh-CUG #10](https://gh-cug.connpass.com/event/417730/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
-- [VS Code Monthly Update December 2026](https://vscode.connpass.com/event/417727/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
-- [第54回コーダー道場まつど開催案内 1月9日（土）13時30分](https://coderdojomatsudo.connpass.com/event/417501/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
-- [Power Platformで業務改善した経験は、どうキャリアにつながる？@オンライン](https://powerplatform-fde.connpass.com/event/417724/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
-- [関西Kaggler会 交流会 in Osaka 2027#1](https://kansaikaggler.connpass.com/event/413676/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
-- [カレー屋を貸し切ってLT会! IoTLT 2027新年会](https://iotlt.connpass.com/event/417690/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
-- [C#超入門（木１９：００）](https://engineeringskype.connpass.com/event/417723/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
-- [lets walk to gether](https://connpass.com/event/417721/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
-- [第13回 DMBOKよもうぜ](https://dmbok-yomouze.connpass.com/event/417720/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
-- [【Copilot認定資格_AB-730 勉強会】第7回 エージェント・Cowork・総復習（45分）](https://powerautomate-create.connpass.com/event/417717/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
+- [懇親会2026/01/14](https://engineers-anime.connpass.com/event/417768/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
+- [Muse 勉強会 #1 〜LT大会・ゆるっと始める夜〜](https://currypurin-dojo.connpass.com/event/417764/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
+- [【神戸・垂水／無料】生成AI実践会｜新しいAIの波、自分の手でひとつ試す #26](https://ai-driven-bonjin.connpass.com/event/417763/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
+- [PBI広島勉強会#15](https://pbil-h.connpass.com/event/416779/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
+- [SORACOM UG 夜のもくもく会 #148](https://soracomug-tokyo.connpass.com/event/417761/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
+- [クリエイター・エンジニアもくもく会 #23](https://kitakata.connpass.com/event/417760/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
+- [気ままに勉強会 #154](https://kimamani.connpass.com/event/417758/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
+- [AIで動画を作ろう会](https://gengen.connpass.com/event/417745/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
+- [Microsoft 365 アドベントカレンダーを読もう](https://happylowcode.connpass.com/event/417754/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
+- [岐阜AI勉強会 第二十六回 2027/4/25](https://connpass.com/event/417749/?utm_campaign=recent_events&utm_source=feed&utm_medium=atom)
 
 
 ---
 ## TECH PLAY - イベント
 
+- [シニアプログラミングもくもく会オンライン2027年1月版](https://techplay.jp/event/1004433)
+- [【年末年始限定の受付】お客様の情報、AIでどう扱う？ 経営者が知っておきたい守り方](https://techplay.jp/event/1004403)
+- [利益を生み続ける会社は、AI時代に何をためているのか](https://techplay.jp/event/1004407)
+- [【無料オンライン】VENTURE PITCH ONLINE Vol.127｜アーリー期スタートアップ6社登壇ピッチ](https://techplay.jp/event/1004428)
 - [【経営者向けAI研修】AIは「使う」から「育てる」へ](https://techplay.jp/event/1004401)
 - [「安心して頼める右腕がほしい」社長へ。AI首席補佐官という選択](https://techplay.jp/event/1004400)
 - [【神戸・三宮】AIナイトラボ第10回｜人を一人増やす前に、AIに渡せる仕事を洗い出す](https://techplay.jp/event/1004421)
 - [AIを1つずつ使うのは、もう終わり？ 会社に「AIチーム」をつくる方法【1/3まで受付】](https://techplay.jp/event/1004394)
 - [【第9回 推し活ユーザー会】🏃駅伝をデータで楽しもう！🎽📊](https://techplay.jp/event/1004388)
 - [社員はAIに何を入れていますか？｜経営者のための情報漏えい対策](https://techplay.jp/event/1004393)
-- [最新Canva AI「Cora」って何？今年もキャンバりましょう！](https://techplay.jp/event/1004056)
-- [【年末年始限定・1/3まで受付】無料｜経営者向けAI研修の動画｜会社の資産は「人」から「知見」へ](https://techplay.jp/event/1004384)
-- [【年末年始限定・1/3まで受付】無料｜経営者向けAI研修の動画｜なぜAIは、何度指摘しても同じ間違いを返すのか](https://techplay.jp/event/1004383)
-- [【年末年始限定・1/3まで受付】無料｜経営者向けAI研修の動画｜社長の右腕はAIに任せる｜ChatGPT「dots」活用術](https://techplay.jp/event/1004382)
 
 
 ---
